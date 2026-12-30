@@ -1,0 +1,2260 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>ارزشیابی هدیه‌های آسمان · درس ۴ تا ۸</title>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --ink:#33255c;--ink2:#5d4b8a;--card:#ffffff;--violet:#7c3aed;--pink:#ec4899;
+  --teal:#0d9488;--gold:#f59e0b;--sky:#0284c7;--rose:#e11d48;--green:#16a34a;
+  --shadow:0 10px 30px rgba(76,29,149,.18);--shadow-sm:0 4px 14px rgba(76,29,149,.14);
+  --r:22px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Vazirmatn',Tahoma,sans-serif;color:var(--ink);min-height:100vh;
+  background:
+    radial-gradient(circle at 8% 4%,#fde68a66 0,transparent 34%),
+    radial-gradient(circle at 94% 10%,#f9a8d466 0,transparent 36%),
+    radial-gradient(circle at 88% 88%,#5eead466 0,transparent 38%),
+    radial-gradient(circle at 6% 92%,#93c5fd66 0,transparent 38%),
+    linear-gradient(160deg,#fdf4ff 0%,#eef2ff 34%,#ecfeff 68%,#fefce8 100%);
+  padding:12px 12px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  overflow-x:hidden;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;
+  background-image:
+    radial-gradient(3px 3px at 24px 34px,#f59e0b88,transparent),
+    radial-gradient(2.5px 2.5px at 130px 96px,#ec489988,transparent),
+    radial-gradient(2px 2px at 210px 44px,#7c3aed88,transparent),
+    radial-gradient(2.5px 2.5px at 70px 180px,#0d948888,transparent);
+  background-size:270px 230px;animation:drift 55s linear infinite}
+@keyframes drift{to{background-position:-540px 460px}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}*{transition:none!important;animation:none!important}}
+.wrap{max-width:880px;margin:0 auto;position:relative;z-index:1}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+svg{display:block}
+.banner{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:4px solid #ffffffcc}
+.banner svg{width:100%;height:clamp(140px,26vw,210px)}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:20px;margin-top:16px;border:2px solid #ffffff}
+h1{font-size:clamp(26px,6vw,40px);font-weight:900;line-height:1.35;text-align:center;
+  background:linear-gradient(90deg,#7c3aed,#ec4899,#f59e0b,#0d9488,#0284c7);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{text-align:center;color:var(--ink2);font-weight:700;margin-top:6px;font-size:clamp(14px,3.6vw,17px);line-height:1.9}
+.lessons-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:18px}
+.lesson-chip{border-radius:18px;padding:12px 4px 10px;text-align:center;color:#fff;box-shadow:var(--shadow-sm);min-height:92px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.lesson-chip .ln{font-size:12px;font-weight:700;opacity:.95}
+.lesson-chip .lt{font-size:clamp(11px,2.9vw,14px);font-weight:900;line-height:1.55}
+.lesson-chip .lp{font-size:11px;font-weight:700;background:#ffffff33;border-radius:999px;padding:1px 9px;margin-top:3px}
+@media(max-width:560px){.lessons-row{grid-template-columns:repeat(5,1fr);gap:5px}.lesson-chip{padding:9px 2px;min-height:84px;border-radius:14px}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.step{border-radius:18px;padding:14px 10px;text-align:center;font-weight:700;font-size:14px;line-height:1.9}
+.step .ic{font-size:28px;display:block;margin-bottom:2px}
+@media(max-width:560px){.steps{grid-template-columns:1fr;gap:8px}.step{display:flex;align-items:center;gap:10px;text-align:right;padding:10px 14px}.step .ic{font-size:24px}}
+.name-box{margin-top:18px;background:linear-gradient(135deg,#fff7ed,#fdf2f8,#eef2ff);border:3px dashed #f0abfc;border-radius:20px;padding:16px}
+.name-box label{font-weight:900;font-size:16px;display:block;margin-bottom:8px}
+.name-box input{width:100%;font-family:inherit;font-size:19px;font-weight:700;color:var(--ink);
+  padding:13px 16px;border-radius:15px;border:3px solid #c4b5fd;background:#fff;min-height:56px}
+.name-box input::placeholder{color:#a78bca;font-weight:500}
+.big-btn{display:block;width:100%;margin-top:16px;padding:16px;border-radius:19px;color:#fff;font-size:20px;font-weight:900;
+  background:linear-gradient(90deg,#7c3aed,#ec4899,#f97316);box-shadow:0 10px 24px rgba(236,72,153,.4);
+  transition:transform .15s,opacity .15s;min-height:62px}
+.big-btn:active{transform:scale(.98)}
+.big-btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.ghost-btn{display:block;width:100%;margin-top:10px;padding:12px;border-radius:16px;font-size:15px;font-weight:800;
+  background:#fff;border:2.5px solid #ddd6fe;color:var(--ink2);min-height:50px}
+details.guide{margin-top:16px;background:#fffbeb;border:2.5px solid #fde68a;border-radius:18px;padding:6px 16px}
+details.guide summary{font-weight:900;cursor:pointer;padding:12px 0;font-size:15px;color:#92400e;min-height:44px}
+details.guide .g-body{padding:2px 0 14px;font-size:14px;line-height:2;color:#78350f}
+details.guide table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+details.guide th,details.guide td{border:1.5px solid #fde68a;padding:6px 8px;text-align:right;background:#fffdf5}
+details.guide th{background:#fef3c7}
+.teacher-line{text-align:center;margin-top:14px;font-weight:700;color:var(--ink2);font-size:14px;line-height:2}
+/* ---- question screen ---- */
+.topbar{background:#fffffff2;
+  border-radius:18px;box-shadow:var(--shadow-sm);padding:10px 14px;border:2px solid #ede9fe}
+.topbar-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.q-chip{font-weight:900;font-size:14px;background:linear-gradient(90deg,#ede9fe,#fce7f3);border-radius:999px;padding:5px 13px}
+.lesson-tag{font-weight:900;font-size:13.5px;color:#fff;border-radius:999px;padding:5px 13px}
+.pts-chip{font-weight:800;font-size:13px;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 12px}
+.mute-btn{margin-inline-start:auto;width:44px;height:44px;border-radius:14px;background:#f5f3ff;font-size:20px;
+  display:flex;align-items:center;justify-content:center;border:2px solid #ede9fe}
+.progress-track{height:14px;background:#ede9fe;border-radius:999px;margin-top:10px;overflow:hidden}
+.progress-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#ec4899,#f59e0b,#22c55e);
+  transition:width .45s ease;min-width:14px}
+.q-title{font-size:clamp(21px,5.4vw,29px);font-weight:900;line-height:1.6;margin-top:16px;text-align:center}
+.q-intro{text-align:center;color:var(--ink2);font-weight:600;line-height:2;margin-top:4px;font-size:15px}
+.section{margin-top:18px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;border:2px solid #fff}
+.section-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:6px}
+.section-badge{color:#fff;font-weight:900;border-radius:999px;padding:4px 14px;font-size:14px}
+.section-pts{font-weight:800;font-size:13px;background:#fef3c7;color:#92400e;border-radius:999px;padding:4px 12px}
+.section-prompt{font-weight:800;font-size:16.5px;line-height:2}
+.section-hint{color:var(--ink2);font-size:13.5px;font-weight:600;line-height:1.95;margin-top:2px}
+/* ordering cards */
+.order-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-top:14px}
+@media(min-width:700px){.order-grid{grid-template-columns:repeat(3,1fr)}.order-grid.five{grid-template-columns:repeat(3,1fr)}}
+.order-card{position:relative;border-radius:19px;padding:10px 8px 12px;text-align:center;background:#faf9ff;
+  border:3px solid #e9e4fb;transition:transform .15s,border-color .15s,background .15s;min-height:44px;width:100%}
+.order-card:active{transform:scale(.97)}
+.order-card svg{width:100%;height:104px}
+.order-card .cap{font-weight:900;font-size:15px;line-height:1.8;margin-top:5px}
+.order-card .desc{font-size:12.5px;color:var(--ink2);font-weight:600;line-height:1.85}
+.order-card .verse{font-size:14.5px;font-weight:800;color:#6d28d9;line-height:1.9}
+.order-card.picked{background:linear-gradient(160deg,#ede9fe,#fce7f3);border-color:#a78bfa}
+.order-badge{position:absolute;top:-9px;inset-inline-start:-7px;width:38px;height:38px;border-radius:50%;color:#fff;
+  font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#7c3aed,#ec4899);box-shadow:0 5px 13px rgba(124,58,237,.45);border:3px solid #fff;z-index:2}
+.seq-line{margin-top:14px;background:#f5f3ff;border-radius:15px;padding:11px 14px;font-weight:800;font-size:14.5px;line-height:2;text-align:center}
+.tool-row{display:flex;gap:9px;margin-top:12px}
+.tool-btn{flex:1;padding:12px;border-radius:15px;font-weight:900;font-size:15px;background:#fff7ed;
+  border:2.5px solid #fed7aa;color:#9a3412;min-height:50px}
+.tool-btn:disabled{opacity:.4;cursor:not-allowed}
+/* matching */
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.match-col{display:flex;flex-direction:column;gap:9px}
+.match-col-title{text-align:center;font-weight:900;font-size:13px;color:var(--ink2)}
+.match-item{position:relative;border-radius:16px;padding:12px 12px 12px 8px;font-weight:800;font-size:14.5px;line-height:1.85;
+  background:#faf9ff;border:3px solid #e9e4fb;text-align:right;min-height:56px;width:100%;
+  transition:border-color .15s,background .15s,transform .12s;display:flex;align-items:center;gap:7px}
+.match-item:active{transform:scale(.98)}
+.match-item.sel{border-color:#f59e0b;background:#fffbeb;box-shadow:0 0 0 3px #fde68a}
+.match-item.paired{background:#f5f3ff}
+.match-badge{flex:0 0 auto;width:32px;height:32px;border-radius:50%;color:#fff;font-weight:900;font-size:15px;
+  display:flex;align-items:center;justify-content:center;border:2.5px solid #fff;box-shadow:var(--shadow-sm)}
+.match-badge.empty{background:#e9e4fb;color:#a78bca;box-shadow:none}
+/* scramble */
+.scr-block{margin-top:16px;background:#faf9ff;border:2.5px solid #ede9fe;border-radius:18px;padding:15px 14px}
+.scr-block:first-of-type{margin-top:12px}
+.scr-sentence{font-size:17px;font-weight:800;line-height:2.3;text-align:center}
+.scr-blank{display:inline-flex;gap:4px;vertical-align:middle;background:#fff;border:3px dashed #c4b5fd;
+  border-radius:13px;padding:3px 10px;min-height:46px;min-width:96px;align-items:center;justify-content:center;margin:0 3px}
+.scr-blank .bl{font-size:21px;font-weight:900;color:#6d28d9;min-width:19px;text-align:center}
+.scr-blank .bl.empty{color:#d8ccf5}
+.scr-tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:13px}
+.scr-tile{width:52px;height:56px;border-radius:15px;font-size:23px;font-weight:900;color:#fff;
+  box-shadow:0 6px 14px rgba(0,0,0,.18);transition:transform .12s,opacity .15s}
+.scr-tile:active{transform:scale(.93)}
+.scr-tile.used{opacity:.22;pointer-events:none;box-shadow:none}
+.scr-tools{display:flex;gap:9px;justify-content:center;margin-top:12px}
+.scr-tools .tool-btn{flex:0 1 170px}
+/* mcq + tf */
+.sub-q{margin-top:16px;background:#faf9ff;border:2.5px solid #ede9fe;border-radius:18px;padding:15px 14px}
+.sub-q:first-of-type{margin-top:12px}
+.sub-q-text{font-weight:900;font-size:16px;line-height:2}
+.opt-list{display:grid;gap:9px;margin-top:11px}
+@media(min-width:640px){.opt-list.two{grid-template-columns:1fr 1fr}}
+.opt-btn{border-radius:16px;padding:13px 15px;font-weight:800;font-size:15px;line-height:1.9;text-align:right;
+  background:#fff;border:3px solid #e9e4fb;min-height:54px;width:100%;transition:border-color .15s,background .15s,transform .12s;
+  display:flex;align-items:center;gap:9px}
+.opt-btn:active{transform:scale(.985)}
+.opt-btn.sel{border-color:#a78bfa;background:linear-gradient(160deg,#ede9fe,#fce7f3)}
+.opt-dot{flex:0 0 auto;width:27px;height:27px;border-radius:50%;border:3px solid #c4b5fd;background:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff;font-weight:900}
+.opt-btn.sel .opt-dot{background:linear-gradient(135deg,#7c3aed,#ec4899);border-color:#a78bfa}
+.tf-row{display:flex;align-items:center;gap:10px;margin-top:11px;background:#faf9ff;border:2.5px solid #ede9fe;
+  border-radius:17px;padding:12px 14px;flex-wrap:wrap}
+.tf-text{flex:1 1 200px;font-weight:800;font-size:15.5px;line-height:2}
+.tf-btns{display:flex;gap:8px}
+.tf-btn{padding:11px 20px;border-radius:14px;font-weight:900;font-size:15px;background:#fff;
+  border:3px solid #e9e4fb;min-height:50px;min-width:88px;transition:all .15s}
+.tf-btn.sel-yes{background:linear-gradient(135deg,#0284c7,#0d9488);color:#fff;border-color:#38bdf8}
+.tf-btn.sel-no{background:linear-gradient(135deg,#9333ea,#db2777);color:#fff;border-color:#e879f9}
+/* pick */
+.pick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.pick-item{position:relative;border-radius:18px;padding:9px 5px 11px;text-align:center;background:#faf9ff;
+  border:3px solid #e9e4fb;transition:all .15s;width:100%;min-height:44px}
+.pick-item svg{width:100%;height:66px}
+.pick-item .pl{font-weight:900;font-size:14.5px;margin-top:3px}
+.pick-item.picked{background:linear-gradient(160deg,#fef3c7,#fce7f3);border-color:#f59e0b}
+.pick-check{position:absolute;top:-8px;inset-inline-start:-6px;width:33px;height:33px;border-radius:50%;color:#fff;
+  background:linear-gradient(135deg,#f59e0b,#ec4899);font-weight:900;font-size:16px;display:flex;align-items:center;
+  justify-content:center;border:3px solid #fff;box-shadow:var(--shadow-sm)}
+.pick-count{text-align:center;font-weight:900;margin-top:13px;font-size:15px;color:var(--ink2)}
+/* bottom nav */
+.bottom-nav{margin-top:18px;background:#fffffff5;border-radius:20px;box-shadow:var(--shadow);padding:12px;border:2px solid #ede9fe}
+.nav-msg{text-align:center;font-weight:800;font-size:14px;line-height:1.95;color:#9a3412;margin-bottom:9px}
+.nav-msg.done{color:#0f766e}
+.nav-row{display:flex;gap:10px}
+.nav-prev{flex:0 0 31%;padding:15px 8px;border-radius:16px;font-weight:900;font-size:16.5px;background:#fff;
+  border:3px solid #c4b5fd;color:#6d28d9;min-height:58px}
+.nav-next{flex:1;padding:15px 8px;border-radius:16px;font-weight:900;font-size:17.5px;color:#fff;min-height:58px;
+  background:linear-gradient(90deg,#7c3aed,#ec4899,#f97316);box-shadow:0 8px 20px rgba(236,72,153,.38);transition:opacity .15s,transform .12s}
+.nav-next:active{transform:scale(.98)}
+.nav-next:disabled{opacity:.42;cursor:not-allowed;box-shadow:none}
+.nav-prev:disabled{opacity:.4;cursor:not-allowed}
+/* report */
+.report-card{background:#fff;border-radius:28px;box-shadow:var(--shadow);overflow:hidden;margin-top:16px;border:3px solid #fff}
+.report-head{padding:24px 18px 18px;text-align:center;color:#fff;
+  background:linear-gradient(120deg,#7c3aed,#db2777 45%,#f97316 78%,#f59e0b)}
+.report-head h2{font-size:clamp(24px,6vw,34px);font-weight:900;line-height:1.5}
+.report-head p{font-weight:700;opacity:.96;line-height:2}
+.report-body{padding:20px 18px 22px}
+.report-meta{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.meta-box{border-radius:16px;padding:11px 14px;font-size:14px;line-height:1.95}
+.meta-box b{font-size:15.5px}
+@media(max-width:520px){.report-meta{grid-template-columns:1fr}}
+.lesson-score{margin-top:13px;border-radius:18px;padding:14px 16px;background:#faf9ff;border:2.5px solid #ede9fe}
+.ls-top{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.ls-dot{width:20px;height:20px;border-radius:7px;flex:0 0 auto}
+.ls-name{font-weight:900;font-size:15.5px;flex:1}
+.ls-score{font-weight:900;font-size:18px}
+.ls-bar{height:17px;background:#ede9fe;border-radius:999px;margin-top:10px;overflow:hidden}
+.ls-fill{height:100%;border-radius:999px;transition:width .8s ease}
+.ls-sub{font-size:13px;font-weight:700;color:var(--ink2);margin-top:7px;line-height:1.9}
+.total-box{margin-top:18px;text-align:center;border-radius:22px;padding:20px 14px;color:#fff;
+  background:linear-gradient(130deg,#312e81,#7c3aed 45%,#db2777)}
+.total-num{font-size:clamp(44px,12vw,64px);font-weight:900;line-height:1.25}
+.total-num small{font-size:22px;font-weight:800;opacity:.9}
+.stars{font-size:34px;letter-spacing:5px;line-height:1.5}
+.stars .off{opacity:.3}
+.level-text{font-size:19px;font-weight:900;line-height:2}
+.encourage{font-weight:600;line-height:2;opacity:.96}
+.sign-row{display:flex;justify-content:space-between;gap:14px;margin-top:20px;flex-wrap:wrap}
+.sign-box{font-weight:800;font-size:14.5px;line-height:2.4}
+.sign-line{display:inline-block;min-width:150px;border-bottom:2.5px dotted #a78bca}
+.report-btns{margin-top:6px}
+.save-btn{background:linear-gradient(90deg,#0d9488,#0284c7);box-shadow:0 10px 24px rgba(2,132,199,.38)}
+/* modal */
+.modal-back{position:fixed;inset:0;background:rgba(43,16,85,.62);z-index:60;display:flex;align-items:center;
+  justify-content:center;padding:16px;backdrop-filter:blur(3px)}
+.modal{background:#fff;border-radius:25px;max-width:460px;width:100%;padding:24px 20px;text-align:center;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:92vh;overflow:auto;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:21px;font-weight:900;line-height:1.8}
+.modal p{color:var(--ink2);font-weight:600;line-height:2.05;margin-top:7px;font-size:15px}
+.modal .m-ic{font-size:46px;line-height:1.3}
+.modal img{width:100%;border-radius:16px;border:3px solid #ede9fe;margin-top:13px}
+.modal-btns{display:grid;gap:9px;margin-top:17px}
+.m-yes{padding:15px;border-radius:16px;color:#fff;font-weight:900;font-size:17px;min-height:56px;
+  background:linear-gradient(90deg,#7c3aed,#ec4899,#f97316)}
+.m-no{padding:13px;border-radius:16px;font-weight:900;font-size:15.5px;background:#fff;border:3px solid #ddd6fe;color:var(--ink2);min-height:52px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:55}
+
+.teacher-badge{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:900;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+  background:linear-gradient(90deg,#6d28d9,#db2777 55%,#f59e0b);
+  border:2.5px solid #fde68a;border-radius:999px;padding:7px 20px;font-size:16px;line-height:1.7;
+  box-shadow:0 7px 18px rgba(219,39,119,.38),inset 0 0 0 2px #ffffff55;text-align:center}
+.teacher-badge .orn{color:#fde68a;font-size:15px}
+.teacher-badge.small{font-size:13.5px;padding:3px 15px;border-width:2px;box-shadow:0 4px 12px rgba(219,39,119,.3)}
+.teacher-badge.light{background:#ffffff2b;border-color:#fde68acc;box-shadow:none;backdrop-filter:blur(2px)}
+.badge-center{text-align:center;margin-top:12px}
+.badge-center.tight{margin-top:9px}
+
+/* ---- driving warm-up ---- */
+.drive-hud{background:#fffffff2;border-radius:18px;box-shadow:var(--shadow-sm);padding:10px 12px;border:2px solid #ede9fe;text-align:center}
+.drive-title{font-size:clamp(19px,5vw,25px);font-weight:900;line-height:1.6}
+.drive-sub{font-weight:800;color:var(--ink2);font-size:13.5px;line-height:1.85}
+.star-counter{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(90deg,#fef3c7,#fce7f3);
+  border:2.5px solid #fcd34d;border-radius:999px;padding:3px 15px;font-weight:900;font-size:15.5px;margin-top:6px}
+.drive-progress{height:12px;background:#ede9fe;border-radius:999px;margin-top:7px;overflow:hidden}
+.drive-progress-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#ec4899,#7c3aed);transition:width .35s ease}
+.drive-scene{position:relative;margin-top:10px;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:4px solid #ffffffcc;height:min(46vh,520px);min-height:330px;touch-action:none;user-select:none;-webkit-user-select:none;background:#7dd3fc}
+.drive-scene>svg{position:absolute;inset:0;width:100%;height:100%}
+.lane-dash{animation:laneMove .55s linear infinite}
+@keyframes laneMove{from{transform:translateY(-46px)}to{transform:translateY(46px)}}
+.cloud-drift{animation:cloudDrift 9s ease-in-out infinite alternate}
+@keyframes cloudDrift{from{transform:translateX(-14px)}to{transform:translateX(20px)}}
+.drive-star{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;pointer-events:none;z-index:3;
+  filter:drop-shadow(0 4px 8px rgba(245,158,11,.65))}
+.drive-star svg{width:100%;height:100%}
+.drive-car{position:absolute;bottom:2.5%;width:clamp(92px,24vw,142px);z-index:4;pointer-events:none;
+  transform:translateX(-50%);filter:drop-shadow(0 10px 14px rgba(30,10,60,.35))}
+.drive-car svg{width:100%;height:auto}
+.drive-celebrate{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:rgba(49,24,110,.45);color:#fff;text-align:center;padding:20px;animation:pop .3s ease}
+.drive-celebrate .big{font-size:clamp(26px,7vw,40px);font-weight:900;line-height:1.7;text-shadow:0 4px 16px rgba(0,0,0,.4)}
+.drive-celebrate .small{font-size:17px;font-weight:800;line-height:2}
+.steer-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;direction:ltr}
+.steer-btn{width:74px;height:74px;border-radius:50%;color:#fff;font-size:38px;font-weight:900;flex:0 0 auto;
+  background:linear-gradient(145deg,#7c3aed,#db2777);border:4px solid #fff;box-shadow:0 10px 24px rgba(124,58,237,.45);
+  touch-action:none;user-select:none;-webkit-user-select:none}
+.steer-btn:active{transform:scale(.93);background:linear-gradient(145deg,#db2777,#f97316)}
+.steer-hint{flex:1;text-align:center;font-weight:800;color:var(--ink2);font-size:14px;line-height:1.95;direction:rtl}
+.skip-btn{display:block;width:100%;margin-top:14px;padding:15px;border-radius:17px;font-size:17px;font-weight:900;color:#fff;
+  background:linear-gradient(90deg,#0d9488,#0284c7);box-shadow:0 9px 22px rgba(2,132,199,.38);min-height:58px}
+
+.lane-line{animation:laneDash .45s linear infinite}
+@keyframes laneDash{to{stroke-dashoffset:-58}}
+.drive-popup{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;
+  background:rgba(43,16,85,.55);padding:14px;backdrop-filter:blur(2px)}
+.drive-qcard{background:#fff;border-radius:24px;max-width:560px;width:100%;padding:20px 18px;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  animation:pop .28s ease;max-height:92vh;overflow:auto}
+.drive-qcard h3{font-size:19px;font-weight:900;line-height:2;margin-top:9px}
+.drive-qcard .opt-btn{padding:11px 13px;font-size:14.5px;min-height:50px}
+.drive-qcard .big-btn{margin-top:13px;padding:14px;font-size:17px;min-height:56px}
+.ring-wrap{position:relative;width:54px;height:54px;flex:0 0 auto}
+.ring-wrap svg{transform:rotate(-90deg);width:54px;height:54px}
+.ring-num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;color:#6d28d9}
+.drive-hud-row{display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.review-q{margin-top:14px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:17px 16px;border:2px solid #fff}
+
+.warn-box{margin-top:18px;border-radius:20px;padding:16px 18px;text-align:center;color:#7f1d1d;
+  background:linear-gradient(135deg,#fef3c7,#ffe4e6 55%,#fce7f3);border:4px solid #f59e0b;
+  box-shadow:0 10px 26px rgba(245,158,11,.4);font-size:clamp(17px,4.6vw,20px);font-weight:900;line-height:2}
+.warn-box .warn-ic{font-size:34px;display:block;line-height:1.3}
+.check-row{display:flex;align-items:center;gap:12px;margin-top:14px;background:#f5f3ff;border:3px solid #c4b5fd;
+  border-radius:17px;padding:14px 16px;font-weight:900;font-size:16px;line-height:1.9;cursor:pointer;min-height:60px}
+.check-row input{width:30px;height:30px;flex:0 0 auto;accent-color:#db2777;cursor:pointer}
+.confirm-name-big{font-size:clamp(26px,7vw,36px);font-weight:900;color:#6d28d9;line-height:1.8;
+  background:linear-gradient(135deg,#ede9fe,#fce7f3);border:3px dashed #c4b5fd;border-radius:18px;padding:12px;margin-top:12px}
+
+/* ---- A4 Nastaliq report ---- */
+.report-card{font-family:'Noto Nastaliq Urdu','Vazirmatn',serif;line-height:2.15;
+  border:6px double #c4b5fd;outline:3px solid #fde68a;outline-offset:-16px}
+.report-head h2{line-height:1.9}
+.report-head p{line-height:2.1}
+.report-body{padding:26px 24px 28px}
+.meta-box{line-height:2.1}
+.ls-name{line-height:2}
+.ls-sub{line-height:2.05}
+.ls-feedback{font-size:15.5px;font-weight:600;color:#6d28d9;line-height:2.15;margin-top:2px}
+.overall-feedback{margin-top:18px;border-radius:20px;padding:16px 20px;line-height:2.3;font-size:16.5px;font-weight:600;
+  background:linear-gradient(135deg,#fffbeb,#fdf2f8,#eef2ff);border:3px solid #fde68a;color:#4c1d95}
+.overall-feedback b{font-size:18px}
+.total-num{line-height:1.7}
+.level-text{line-height:2.1}
+.encourage{line-height:2.2}
+.sign-box{line-height:2.6}
+
+.wt-block{margin-top:16px;background:linear-gradient(160deg,#f0f9ff,#fdf2f8);border:2.5px solid #bae6fd;border-radius:20px;padding:15px 13px}
+.wt-title{text-align:center;font-size:19px;font-weight:900;line-height:1.9}
+.wt-figure{width:min(210px,58vw);margin:4px auto 2px}
+.wt-figure svg{width:100%;height:auto}
+.wt-grid{grid-template-columns:repeat(2,1fr)}
+@media(min-width:640px){.wt-grid{grid-template-columns:repeat(3,1fr)}}
+.wt-card svg{height:78px}
+.drop-fall{animation:dropFall 1.15s ease-in infinite}
+@keyframes dropFall{0%{transform:translateY(-6px);opacity:0}35%{opacity:.95}100%{transform:translateY(16px);opacity:0}}
+.sparkle{animation:sparklePulse 1.6s ease-in-out infinite alternate;transform-origin:center}
+@keyframes sparklePulse{from{opacity:.35}to{opacity:1}}
+.flower-wrap{max-width:430px;margin:8px auto 0}
+.flower-svg{width:100%;height:auto}
+.flower-sway{transform-origin:200px 286px;animation:flowerSway 4.5s ease-in-out infinite alternate}
+@keyframes flowerSway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.petal{cursor:pointer}
+.petal:active{opacity:.85}
+.name-chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:13px}
+.name-chip{padding:12px 18px;border-radius:999px;font-weight:900;font-size:15.5px;background:#fff;
+  border:3px solid #c4b5fd;color:var(--ink);min-height:52px;transition:all .15s;box-shadow:var(--shadow-sm)}
+.name-chip.sel{background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff;border-color:#f0abfc;transform:scale(1.05)}
+.name-chip.placed{background:#ede9fe;color:#6d28d9;border-color:#a78bfa}
+
+/* ---- Lesson 4 eclipse theme ---- */
+.eclipse-moon{animation:eclipseMove 7s ease-in-out infinite alternate}
+@keyframes eclipseMove{from{transform:translateX(-30px)}to{transform:translateX(12px)}}
+.sec-theme-0{background:linear-gradient(165deg,#eef2ff,#fdf2f8 70%,#fff7ed);
+  background-image:radial-gradient(2.5px 2.5px at 26px 30px,#f59e0b66,transparent),radial-gradient(2px 2px at 120px 84px,#7c3aed55,transparent),linear-gradient(165deg,#eef2ff,#fdf2f8 70%,#fff7ed);
+  background-size:190px 160px,190px 160px,100% 100%;border:3px solid #c7d2fe}
+.eclipse-order{position:relative}
+.eclipse-order .order-card{border-radius:96px 96px 22px 22px;border-width:4px;
+  background:linear-gradient(170deg,#ffffff,#ede9fe 75%,#fce7f3);box-shadow:0 8px 20px rgba(76,29,149,.16)}
+.eclipse-order .order-card svg{height:122px}
+.eclipse-order .order-card.picked{border-color:#f59e0b;background:linear-gradient(170deg,#fffbeb,#fce7f3)}
+.match-icon{flex:0 0 auto;width:46px;height:46px}
+.match-icon svg{width:100%;height:100%}
+.scr-tile.star-piece{border-radius:50%;box-shadow:0 0 16px 4px rgba(245,158,11,.65),0 6px 14px rgba(0,0,0,.18);
+  background-image:radial-gradient(circle at 32% 28%,#ffffffcc,transparent 46%)}
+/* ---- Lesson 5 neighborhood theme ---- */
+.sec-theme-1{background:linear-gradient(170deg,#ecfeff,#f0fdf4 72%,#fefce8);border:3px solid #a7f3d0}
+.tf-bubble{position:relative;border-radius:24px;border-width:3px}
+.tf-bubble:nth-of-type(odd){background:#eff6ff;border-color:#bfdbfe}
+.tf-bubble:nth-of-type(even){background:#fdf2f8;border-color:#fbcfe8}
+.tf-bubble::after{content:"";position:absolute;bottom:-13px;inset-inline-start:44px;width:22px;height:22px;
+  background:inherit;border-inline-start:3px solid #bfdbfe;border-bottom:3px solid #bfdbfe;transform:rotate(-45deg);border-bottom-left-radius:6px}
+.scr-tile.brick-piece{border-radius:9px;
+  background-image:repeating-linear-gradient(0deg,transparent 0 12px,#ffffff55 12px 14px),repeating-linear-gradient(90deg,transparent 0 22px,#ffffff44 22px 24px)}
+
+.sent-bubble{position:relative;margin-top:14px;background:#ffffff;border:3.5px solid #7dd3fc;border-radius:24px;
+  padding:16px 18px;font-size:19px;font-weight:900;line-height:2.1;text-align:center;color:#075985;box-shadow:var(--shadow-sm)}
+.sent-bubble::after{content:"";position:absolute;bottom:-14px;inset-inline-start:56px;width:24px;height:24px;background:#fff;
+  border-inline-start:3.5px solid #7dd3fc;border-bottom:3.5px solid #7dd3fc;transform:rotate(-45deg);border-bottom-left-radius:7px}
+.sent-pieces{display:flex;flex-wrap:wrap;gap:11px;justify-content:center;margin-top:22px}
+.sent-piece{position:relative;padding:16px 20px;border-radius:12px;color:#fff;font-weight:900;font-size:17px;line-height:1.9;
+  min-height:60px;box-shadow:0 8px 18px rgba(0,0,0,.2);transition:transform .13s,opacity .15s;
+  background-image:repeating-linear-gradient(0deg,transparent 0 14px,#ffffff4d 14px 16px),repeating-linear-gradient(90deg,transparent 0 26px,#ffffff3d 26px 28px)}
+.sent-piece:active{transform:scale(.96)}
+.sent-piece.picked{opacity:.55;transform:scale(.97)}
+
+.flower-wrap{position:relative}
+.petal-btn{position:absolute;transform:translate(-50%,-50%);width:30%;aspect-ratio:1;border-radius:50%;
+  background:transparent;color:#ffffff;font-weight:900;line-height:1.5;padding:6px;min-height:44px}
+.petal-btn .rel{font-size:19px;display:block;text-shadow:0 2px 6px rgba(0,0,0,.25)}
+.petal-btn .nm{font-size:13.5px;display:block;line-height:1.6;text-shadow:0 2px 6px rgba(0,0,0,.3)}
+.petal-btn:active{background:rgba(255,255,255,.28)}
+
+/* ---- praying figure animations ---- */
+.pose-figure{transform-box:fill-box;transform-origin:50% 92%}
+.pose-takbir .arm-l{transform-box:fill-box;transform-origin:88% 88%;animation:takbirL 2.2s ease-in-out infinite}
+.pose-takbir .arm-r{transform-box:fill-box;transform-origin:12% 88%;animation:takbirR 2.2s ease-in-out infinite}
+@keyframes takbirL{0%,100%{transform:rotate(16deg)}45%,60%{transform:rotate(-6deg)}}
+@keyframes takbirR{0%,100%{transform:rotate(-16deg)}45%,60%{transform:rotate(6deg)}}
+.pose-reading{animation:readSway 2.6s ease-in-out infinite}
+@keyframes readSway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.read-glow{animation:glowPulse 1.8s ease-in-out infinite}
+@keyframes glowPulse{0%,100%{opacity:.25}50%{opacity:.75}}
+.pose-ruku{transform-origin:82% 88%;animation:rukuBow 2.4s ease-in-out infinite}
+@keyframes rukuBow{0%,100%{transform:rotate(-7deg) translateY(-3px)}45%,62%{transform:rotate(3deg) translateY(2px)}}
+.pose-sujud{transform-origin:78% 92%;animation:sujudDown 2.8s ease-in-out infinite}
+@keyframes sujudDown{0%,100%{transform:rotate(-5deg) translateY(-4px)}45%,65%{transform:rotate(2.5deg) translateY(2px)}}
+.pose-cycle{animation:rakatCycle 4.2s ease-in-out infinite}
+@keyframes rakatCycle{0%,18%{transform:rotate(0deg)}38%,52%{transform:rotate(9deg) translateY(4px)}72%,86%{transform:rotate(14deg) translateY(9px)}100%{transform:rotate(0deg)}}
+.pose-sitting .head-g{transform-box:fill-box;transform-origin:50% 88%;animation:salamTurn 3.6s ease-in-out infinite}
+@keyframes salamTurn{0%,18%{transform:rotate(0deg)}32%,48%{transform:rotate(11deg)}62%,78%{transform:rotate(-11deg)}92%,100%{transform:rotate(0deg)}}
+.hand-anim{transform-box:fill-box;transform-origin:center;animation:washMove 1.5s ease-in-out infinite}
+@keyframes washMove{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.heart-pulse{transform-box:fill-box;transform-origin:center;animation:heartPulse 1.6s ease-in-out infinite}
+@keyframes heartPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+.anim-paused,.anim-paused *{animation-play-state:paused!important}
+.footer-note{text-align:center;color:#8b7bb8;font-size:12.5px;font-weight:600;margin-top:18px;line-height:2}
+
+/* ---- option pages: namaz-e ayat order, wudu, tayammum ----
+   Middle size: compact header, but cards/figures/text big enough for
+   4th-graders to read and tap; a short scroll on a phone is fine. */
+body.compact-page{padding:8px 4px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+body.compact-page .topbar{padding:7px 10px;border-radius:17px}
+body.compact-page .topbar-row{gap:6px;flex-wrap:nowrap}
+body.compact-page .q-chip{font-size:13px;line-height:1.55;padding:4px 11px;white-space:nowrap}
+body.compact-page .lesson-tag{font-size:13px;line-height:1.55;padding:4px 11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.compact-page .pts-chip{font-size:12.5px;line-height:1.55;padding:4px 10px;white-space:nowrap}
+body.compact-page .mute-btn{width:36px;height:36px;font-size:17px;border-radius:12px;flex:0 0 auto}
+body.compact-page .badge-center.tight{margin-top:5px;display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap}
+body.compact-page .teacher-badge.small{font-size:13.5px;line-height:1.5;padding:3px 16px}
+body.compact-page .progress-track{height:8px;margin-top:6px}
+body.compact-page .section{margin-top:9px;padding:12px 4px;border-radius:20px}
+body.compact-page .section-head{display:none}
+body.compact-page .section-prompt{font-size:16.5px;line-height:1.65;text-align:center;padding:0 8px}
+body.compact-page .section-hint{font-size:13px;line-height:1.65;text-align:center;padding:0 10px}
+body.compact-namaz .section-hint{display:none}
+body.compact-page .order-grid{gap:7px;margin-top:10px}
+body.compact-page .order-card{padding:9px 4px 10px;border-width:3px;border-radius:17px}
+body.compact-page .order-badge{width:34px;height:34px;font-size:17px;top:-8px;inset-inline-start:-5px;border-width:3px}
+body.compact-page .seq-line{display:none}
+body.compact-page .tool-row{margin-top:10px;gap:8px}
+body.compact-page .tool-btn{padding:10px 8px;font-size:14.5px;min-height:47px;border-radius:14px}
+body.compact-page .bottom-nav{margin-top:10px;padding:10px;border-radius:18px}
+body.compact-page .nav-msg{font-size:13.5px;line-height:1.6;margin-bottom:6px}
+body.compact-page .nav-prev{min-height:50px;padding:10px 8px;font-size:16px;border-radius:15px}
+body.compact-page .nav-next{min-height:50px;padding:10px 8px;font-size:16.5px;border-radius:15px}
+body.compact-page .footer-note{display:none}
+/* namaz-e ayat: 10 pose cards, 3 columns */
+body.compact-page .eclipse-order{grid-template-columns:repeat(3,1fr)}
+body.compact-page .eclipse-order .order-card{border-radius:64px 64px 17px 17px;padding:9px 2px 10px}
+body.compact-page .eclipse-order .order-card svg{height:54px}
+body.compact-page .eclipse-order .verse{font-size:13px;line-height:1.6}
+body.compact-page .eclipse-order .cap{font-size:14px;line-height:1.6;margin-top:2px}
+body.compact-page .eclipse-order .desc{font-size:12px;line-height:1.65}
+/* wudu (7 steps) + tayammum (5 steps) */
+body.compact-page .wt-block{margin-top:9px;padding:11px 5px;border-radius:19px}
+body.compact-page .wt-title{font-size:18px;line-height:1.6}
+body.compact-page .wt-figure{width:min(142px,40vw);margin:3px auto 1px}
+body.compact-page .wt-grid{grid-template-columns:repeat(3,1fr)}
+body.compact-page .wt-card svg{height:56px}
+body.compact-page .wt-card .cap{font-size:14.5px;line-height:1.65;margin-top:3px}
+/* shorter phones (~700px tall): header tighter, cards stay readable */
+@media (max-height:770px){
+  body.compact-page{padding-top:6px}
+  body.compact-page .topbar{padding:5px 9px}
+  body.compact-page .mute-btn{width:33px;height:33px}
+  body.compact-page .badge-center.tight{margin-top:4px}
+  body.compact-page .teacher-badge.small{font-size:13px;padding:2px 14px}
+  body.compact-page .progress-track{height:7px;margin-top:4px}
+  body.compact-page .section{margin-top:7px;padding:9px 4px}
+  body.compact-page .section-prompt{font-size:15.5px}
+  body.compact-page .section-hint{display:none}
+  body.compact-page .order-grid{margin-top:8px;gap:6px}
+  body.compact-page .eclipse-order .order-card{padding:7px 2px 8px}
+  body.compact-page .eclipse-order .order-card svg{height:46px}
+  body.compact-page .eclipse-order .verse{font-size:12.5px;line-height:1.55}
+  body.compact-page .eclipse-order .cap{font-size:13.5px;line-height:1.55}
+  body.compact-page .eclipse-order .desc{font-size:11.5px;line-height:1.55}
+  body.compact-page .wt-block{margin-top:7px;padding:9px 5px}
+  body.compact-page .wt-title{font-size:17px}
+  body.compact-page .wt-figure{width:min(118px,34vw)}
+  body.compact-page .wt-card svg{height:48px}
+  body.compact-page .wt-card .cap{font-size:13.5px;line-height:1.6}
+  body.compact-page .tool-row{margin-top:8px}
+  body.compact-page .tool-btn{min-height:44px;font-size:14px;padding:8px}
+  body.compact-page .bottom-nav{margin-top:8px;padding:9px}
+  body.compact-page .nav-prev,body.compact-page .nav-next{min-height:47px;padding:9px 8px}
+}
+/* wide screens keep roomier cards on these pages */
+@media (min-width:700px){
+  body.compact-page .section{padding:14px}
+  body.compact-page .eclipse-order .order-card svg{height:88px}
+  body.compact-page .eclipse-order .verse{font-size:14px}
+  body.compact-page .eclipse-order .cap{font-size:15px}
+  body.compact-page .eclipse-order .desc{font-size:12.5px;line-height:1.7}
+  body.compact-page .wt-figure{width:176px}
+  body.compact-page .wt-card svg{height:66px}
+  body.compact-page .wt-card .cap{font-size:14.5px}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div id="modal-root"></div>
+<canvas id="confetti" hidden></canvas>
+<script>
+"use strict";
+/* ================= helpers ================= */
+var $=function(s){return document.querySelector(s)};
+function fa(n){return String(n).replace(/[0-9]/g,function(d){return "۰۱۲۳۴۵۶۷۸۹"[d]}).replace(/\./g,"٫")}
+function fmtScore(x){var r=Math.round(x*10)/10;return fa(r%1===0?String(r):r.toFixed(1))}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+/* neutral tap sound */
+var audioCtx=null,muted=false;
+function tapSound(freq){if(muted)return;try{
+  if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  var o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.value=freq||660;
+  g.gain.setValueAtTime(.12,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+.14);
+  o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.15);
+}catch(e){}}
+
+/* ================= lessons ================= */
+var LESSONS=[
+ {num:4,title:"یک نماز و ده رکوع!",sub:"نماز آیات",c1:"#4338ca",c2:"#9333ea",soft:"#eef2ff"},
+ {num:5,title:"سخنی که سه بار تکرار شد!",sub:"حق همسایه",c1:"#0d9488",c2:"#22c55e",soft:"#ecfdf5"},
+ {num:6,title:"حرمی با دو گنبد",sub:"امام موسی کاظم و امام جواد (ع)",c1:"#b45309",c2:"#f59e0b",soft:"#fffbeb"},
+ {num:7,title:"نماز در کوهستان",sub:"تیمّم",c1:"#0284c7",c2:"#06b6d4",soft:"#f0f9ff"},
+ {num:8,title:"دیدار دوست",sub:"امام رضا (ع)",c1:"#be185d",c2:"#f97316",soft:"#fdf2f8"}
+];
+/* ================= SVG banners ================= */
+function starField(n,w,h,seed){var s="",x=seed;for(var i=0;i<n;i++){x=(x*9301+49297)%233280;var px=x/233280*w;x=(x*9301+49297)%233280;var py=x/233280*h;
+ s+='<circle cx="'+px.toFixed(0)+'" cy="'+py.toFixed(0)+'" r="'+(1.4+(i%3))+'" fill="#fff" opacity="'+(.45+(i%5)*.12)+'"/>'}return s}
+function bannerSVG(li){
+ var L=LESSONS[li],id="b"+L.num;
+ if(li===0)return '<svg viewBox="0 0 800 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="خورشیدگرفتگی و مسجد در آسمان شب">'
+ +'<defs><linearGradient id="'+id+'sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#6d28d9"/><stop offset="1" stop-color="#db2777"/></linearGradient>'
+ +'<radialGradient id="'+id+'cor"><stop offset=".55" stop-color="#fde68a"/><stop offset=".8" stop-color="#f59e0b" stop-opacity=".55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient></defs>'
+ +'<rect width="800" height="230" fill="url(#'+id+'sky)"/>'+starField(46,800,150,7)
+ +'<circle cx="560" cy="86" r="96" fill="url(#'+id+'cor)"/>'
+ +'<g stroke="#fbbf24" stroke-width="5" stroke-linecap="round" opacity=".9">'
+ +[0,45,90,135,180,225,270,315].map(function(a){var r1=58,r2=78,rad=a*Math.PI/180;
+   return '<line x1="'+(560+r1*Math.cos(rad)).toFixed(0)+'" y1="'+(86+r1*Math.sin(rad)).toFixed(0)+'" x2="'+(560+r2*Math.cos(rad)).toFixed(0)+'" y2="'+(86+r2*Math.sin(rad)).toFixed(0)+'"/>'}).join("")+'</g>'
+ +'<circle cx="560" cy="86" r="50" fill="#fbbf24"/><circle class="eclipse-moon" cx="548" cy="78" r="47" fill="#312e81"/>'
+ +'<circle cx="150" cy="52" r="24" fill="#fef3c7"/><circle cx="140" cy="46" r="21" fill="#3b2a7a"/>'
+ +'<ellipse cx="250" cy="70" rx="66" ry="17" fill="#ffffff" opacity=".22"/><ellipse cx="700" cy="48" rx="58" ry="14" fill="#ffffff" opacity=".2"/>'
+ +'<path d="M0 230 L0 196 Q200 172 420 190 Q640 206 800 188 L800 230 Z" fill="#241254"/>'
+ +'<g fill="#170b3d"><rect x="300" y="168" width="200" height="62"/><path d="M330 168 Q400 104 470 168 Z"/>'
+ +'<rect x="392" y="92" width="16" height="34" rx="6"/><circle cx="400" cy="86" r="9"/>'
+ +'<rect x="252" y="128" width="26" height="102"/><path d="M246 128 Q265 96 284 128 Z"/>'
+ +'<rect x="522" y="128" width="26" height="102"/><path d="M516 128 Q535 96 554 128 Z"/></g>'
+ +'<g fill="#fde68a"><rect x="352" y="188" width="20" height="30" rx="9"/><rect x="388" y="182" width="24" height="48" rx="11"/><rect x="428" y="188" width="20" height="30" rx="9"/>'
+ +'<rect x="259" y="146" width="12" height="20" rx="6"/><rect x="529" y="146" width="12" height="20" rx="6"/></g></svg>';
+ if(li===1)return '<svg viewBox="0 0 800 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="خانه‌های رنگی یک محله">'
+ +'<defs><linearGradient id="'+id+'sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".7" stop-color="#bae6fd"/><stop offset="1" stop-color="#fef9c3"/></linearGradient></defs>'
+ +'<rect width="800" height="230" fill="url(#'+id+'sky)"/>'
+ +'<circle cx="92" cy="52" r="34" fill="#fde047"/><circle cx="92" cy="52" r="46" fill="#fde047" opacity=".3"/>'
+ +'<g fill="#fff" opacity=".95"><ellipse cx="300" cy="46" rx="62" ry="18"/><ellipse cx="340" cy="36" rx="42" ry="16"/><ellipse cx="640" cy="58" rx="70" ry="19"/><ellipse cx="684" cy="47" rx="44" ry="15"/></g>'
+ +'<path d="M0 230 L0 192 Q260 172 520 188 Q700 198 800 186 L800 230 Z" fill="#4ade80"/>'
+ +'<path d="M0 230 Q400 196 800 224 L800 230 Z" fill="#22c55e"/>'
+ +[[70,"#fda4af","#be123c"],[225,"#fde68a","#b45309"],[385,"#a5b4fc","#4338ca"],[545,"#6ee7b7","#047857"]].map(function(h){
+   var x=h[0];return '<g><rect x="'+x+'" y="122" width="118" height="84" rx="7" fill="'+h[1]+'"/>'
+   +'<path d="M'+(x-13)+' 126 L'+(x+59)+' 76 L'+(x+131)+' 126 Z" fill="'+h[2]+'"/>'
+   +'<rect x="'+(x+44)+'" y="156" width="32" height="50" rx="13" fill="#7c4a21"/>'
+   +'<rect x="'+(x+12)+'" y="140" width="24" height="24" rx="5" fill="#e0f2fe" stroke="#fff" stroke-width="3"/>'
+   +'<rect x="'+(x+82)+'" y="140" width="24" height="24" rx="5" fill="#e0f2fe" stroke="#fff" stroke-width="3"/></g>'}).join("")
+ +'<g><rect x="700" y="158" width="13" height="48" fill="#92400e"/><circle cx="706" cy="132" r="40" fill="#16a34a"/><circle cx="680" cy="150" r="26" fill="#22c55e"/><circle cx="732" cy="150" r="26" fill="#15803d"/></g>'
+ +'<g><rect x="18" y="166" width="11" height="40" fill="#92400e"/><circle cx="24" cy="144" r="32" fill="#16a34a"/><circle cx="4" cy="160" r="20" fill="#22c55e"/></g>'
+ +'<g><circle cx="316" cy="168" r="15" fill="#ffd9b3" stroke="#c47f42" stroke-width="2"/><path d="M301 166 Q316 146 331 166 Q316 156 301 166Z" fill="#5b3a1e"/><path d="M300 206 L304 182 Q316 176 328 182 L332 206Z" fill="#db2777"/><circle cx="311" cy="168" r="2" fill="#33255c"/><circle cx="321" cy="168" r="2" fill="#33255c"/><path d="M311 175 Q316 179 321 175" stroke="#b45309" stroke-width="2" fill="none" stroke-linecap="round"/></g>'
+ +'<g><circle cx="486" cy="168" r="15" fill="#ffd9b3" stroke="#c47f42" stroke-width="2"/><path d="M471 164 Q486 144 501 164 L501 172 Q486 160 471 172Z" fill="#0d9488"/><path d="M470 206 L474 182 Q486 176 498 182 L502 206Z" fill="#f59e0b"/><circle cx="481" cy="168" r="2" fill="#33255c"/><circle cx="491" cy="168" r="2" fill="#33255c"/><path d="M481 175 Q486 179 491 175" stroke="#b45309" stroke-width="2" fill="none" stroke-linecap="round"/></g>'
+ +'<g fill="#ec4899"><path d="M470 62 c-7-13-30-9-30 6 0 12 16 19 30 30 14-11 30-18 30-30 0-15-23-19-30-6z"/>'
+ +'<path d="M168 84 c-5-10-23-7-23 5 0 9 12 14 23 23 11-9 23-14 23-23 0-12-18-15-23-5z" opacity=".85"/></g></svg>';
+ if(li===2)return '<svg viewBox="0 0 800 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="حرم با دو گنبد طلایی در کاظمین">'
+ +'<defs><linearGradient id="'+id+'sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7490"/><stop offset=".6" stop-color="#38bdf8"/><stop offset="1" stop-color="#fef3c7"/></linearGradient>'
+ +'<linearGradient id="'+id+'gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/></linearGradient></defs>'
+ +'<rect width="800" height="230" fill="url(#'+id+'sky)"/>'+starField(18,800,80,21)
+ +'<circle cx="716" cy="48" r="30" fill="#fef08a"/><circle cx="716" cy="48" r="43" fill="#fef08a" opacity=".3"/>'
+ +'<g fill="#fff" opacity=".9"><ellipse cx="130" cy="52" rx="64" ry="17"/><ellipse cx="560" cy="38" rx="54" ry="14"/></g>'
+ +'<rect x="150" y="168" width="500" height="62" fill="#0f766e"/>'
+ +'<g fill="#99f6e4">'+[0,1,2,3,4,5,6,7].map(function(i){return '<path d="M'+(172+i*60)+' 230 L'+(172+i*60)+' 196 Q'+(192+i*60)+' 180 '+(212+i*60)+' 196 L'+(212+i*60)+' 230 Z"/>'}).join("")+'</g>'
+ +'<rect x="150" y="158" width="500" height="14" fill="#f59e0b"/>'
+ +[300,500].map(function(cx){return '<g><rect x="'+(cx-58)+'" y="138" width="116" height="24" fill="#115e59"/>'
+   +'<path d="M'+(cx-62)+' 140 Q'+(cx-58)+' 74 '+cx+' 52 Q'+(cx+58)+' 74 '+(cx+62)+' 140 Z" fill="url(#'+id+'gold)"/>'
+   +'<rect x="'+(cx-3)+'" y="26" width="6" height="30" fill="#b45309"/><circle cx="'+cx+'" cy="22" r="8" fill="#fde68a"/>'
+   +'<path d="M'+cx+' 26 l34 8 l-34 9 z" fill="#16a34a"/></g>'}).join("")
+ +[108,668].map(function(x){return '<g><rect x="'+x+'" y="96" width="24" height="134" fill="#0f766e"/>'
+   +'<rect x="'+(x-6)+'" y="118" width="36" height="13" rx="5" fill="#f59e0b"/>'
+   +'<path d="M'+(x-5)+' 98 Q'+(x+12)+' 58 '+(x+29)+' 98 Z" fill="url(#'+id+'gold)"/>'
+   +'<rect x="'+(x+9)+'" y="42" width="5" height="22" fill="#b45309"/><circle cx="'+(x+12)+'" cy="38" r="6" fill="#fde68a"/>'
+   +'<rect x="'+(x+6)+'" y="150" width="12" height="24" rx="6" fill="#fef3c7"/></g>'}).join("")
+ +'<path d="M0 230 L0 214 Q400 198 800 214 L800 230 Z" fill="#134e4a"/></svg>';
+ if(li===3)return '<svg viewBox="0 0 800 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="کوهستان با قله‌های برفی و جوی آب">'
+ +'<defs><linearGradient id="'+id+'sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0284c7"/><stop offset=".65" stop-color="#7dd3fc"/><stop offset="1" stop-color="#fef9c3"/></linearGradient></defs>'
+ +'<rect width="800" height="230" fill="url(#'+id+'sky)"/>'
+ +'<circle cx="690" cy="50" r="32" fill="#fde047"/><circle cx="690" cy="50" r="46" fill="#fde047" opacity=".3"/>'
+ +'<g fill="#fff" opacity=".95"><ellipse cx="170" cy="46" rx="66" ry="18"/><ellipse cx="430" cy="34" rx="52" ry="14"/></g>'
+ +'<path d="M-20 230 L170 66 L330 230 Z" fill="#64748b"/><path d="M128 104 L170 66 L214 106 L192 96 L172 112 L150 94 Z" fill="#fff"/>'
+ +'<path d="M210 230 L430 40 L640 230 Z" fill="#475569"/><path d="M378 86 L430 40 L484 88 L456 74 L432 94 L406 72 Z" fill="#fff"/>'
+ +'<path d="M520 230 L680 96 L820 230 Z" fill="#64748b"/><path d="M646 126 L680 96 L716 128 L696 118 L680 132 L662 116 Z" fill="#fff"/>'
+ +'<path d="M0 230 L0 198 Q220 178 430 194 Q640 208 800 192 L800 230 Z" fill="#22c55e"/>'
+ +'<path d="M430 196 Q400 214 350 230 L470 230 Q450 212 462 198 Z" fill="#38bdf8"/>'
+ +[[70,178],[118,190],[600,182],[648,194],[252,196]].map(function(p){var x=p[0],y=p[1];
+   return '<g><rect x="'+(x-4)+'" y="'+y+'" width="9" height="24" fill="#92400e"/>'
+   +'<path d="M'+x+' '+(y-52)+' L'+(x+24)+' '+y+' L'+(x-24)+' '+y+' Z" fill="#15803d"/>'
+   +'<path d="M'+x+' '+(y-38)+' L'+(x+18)+' '+(y-8)+' L'+(x-18)+' '+(y-8)+' Z" fill="#16a34a"/></g>'}).join("")
+ +'<g fill="#a8a29e"><ellipse cx="180" cy="218" rx="30" ry="13"/><ellipse cx="560" cy="220" rx="36" ry="14"/><ellipse cx="730" cy="212" rx="24" ry="11"/></g>'
+ +'<g stroke="#1e3a5f" stroke-width="3" fill="none" stroke-linecap="round"><path d="M300 62 q9-9 18 0 q9-9 18 0"/><path d="M540 84 q8-8 16 0 q8-8 16 0"/></g></svg>';
+ return '<svg viewBox="0 0 800 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="حرم امام رضا (ع) در مشهد با گنبد طلایی">'
+ +'<defs><linearGradient id="'+id+'sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7e22ce"/><stop offset=".55" stop-color="#db2777"/><stop offset="1" stop-color="#fb923c"/></linearGradient>'
+ +'<linearGradient id="'+id+'gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/></linearGradient></defs>'
+ +'<rect width="800" height="230" fill="url(#'+id+'sky)"/>'+starField(30,800,100,33)
+ +'<circle cx="120" cy="56" r="27" fill="#fef3c7"/><circle cx="109" cy="49" r="24" fill="#9333ea"/>'
+ +'<ellipse cx="660" cy="52" rx="66" ry="16" fill="#fff" opacity=".25"/><ellipse cx="250" cy="40" rx="54" ry="13" fill="#fff" opacity=".22"/>'
+ +'<rect x="120" y="172" width="560" height="58" fill="#581c87"/>'
+ +'<g fill="#f5d0fe">'+[0,1,2,3,4,5,6,7,8].map(function(i){return '<path d="M'+(140+i*60)+' 230 L'+(140+i*60)+' 200 Q'+(159+i*60)+' 186 '+(178+i*60)+' 200 L'+(178+i*60)+' 230 Z"/>'}).join("")+'</g>'
+ +'<rect x="120" y="162" width="560" height="13" fill="#f59e0b"/>'
+ +'<g><rect x="322" y="140" width="156" height="26" fill="#6b21a8"/>'
+ +'<path d="M316 142 Q322 58 400 34 Q478 58 484 142 Z" fill="url(#'+id+'gold)"/>'
+ +'<path d="M352 140 Q358 78 400 52 Q442 78 448 140" fill="none" stroke="#b45309" stroke-width="4" opacity=".55"/>'
+ +'<rect x="396" y="8" width="7" height="30" fill="#92400e"/><circle cx="400" cy="8" r="8" fill="#fde68a"/>'
+ +'<path d="M403 10 l40 9 l-40 10 z" fill="#16a34a"/></g>'
+ +[196,572].map(function(x){return '<g><rect x="'+x+'" y="92" width="30" height="138" fill="#6b21a8"/>'
+   +'<rect x="'+(x-7)+'" y="116" width="44" height="14" rx="6" fill="#f59e0b"/>'
+   +'<path d="M'+(x-6)+' 94 Q'+(x+15)+' 48 '+(x+36)+' 94 Z" fill="url(#'+id+'gold)"/>'
+   +'<rect x="'+(x+12)+'" y="30" width="6" height="24" fill="#92400e"/><circle cx="'+(x+15)+'" cy="26" r="7" fill="#fde68a"/>'
+   +'<rect x="'+(x+8)+'" y="146" width="14" height="28" rx="7" fill="#fef3c7"/></g>'}).join("")
+ +'<g stroke="#3b0764" stroke-width="3" fill="none" stroke-linecap="round"><path d="M540 70 q9-9 18 0 q9-9 18 0"/><path d="M590 96 q8-8 16 0 q8-8 16 0"/></g>'
+ +'<path d="M0 230 L0 216 Q400 202 800 216 L800 230 Z" fill="#3b0764"/></svg>';
+}
+/* ================= prayer pose SVG ================= */
+function poseSVG(pose,color,bg,extraClass){
+ var skin="#ffd9b3",dark="#8a5a2b";
+ var head=function(cx,cy,cap){return '<circle cx="'+cx+'" cy="'+cy+'" r="14" fill="'+skin+'" stroke="'+dark+'" stroke-width="2"/>'
+   +'<path d="M'+(cx-14)+' '+(cy-3)+' Q'+cx+' '+(cy-24)+' '+(cx+14)+' '+(cy-3)+' Q'+cx+' '+(cy-10)+' '+(cx-14)+' '+(cy-3)+' Z" fill="#fff" stroke="'+dark+'" stroke-width="1.6"/>'
+   +(cap?'<circle cx="'+(cx-5)+'" cy="'+(cy+2)+'" r="1.9" fill="#33255c"/><circle cx="'+(cx+5)+'" cy="'+(cy+2)+'" r="1.9" fill="#33255c"/>'
+   +'<path d="M'+(cx-4)+' '+(cy+8)+' Q'+cx+' '+(cy+12)+' '+(cx+4)+' '+(cy+8)+'" stroke="#b45309" stroke-width="2" fill="none" stroke-linecap="round"/>'
+   :'<circle cx="'+(cx-6)+'" cy="'+(cy+2)+'" r="1.9" fill="#33255c"/>')};
+ var arm=function(x1,y1,x2,y2,cls){return '<g class="'+(cls||"")+'"><line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" stroke-width="13" stroke-linecap="round"/>'
+   +'<circle cx="'+x2+'" cy="'+y2+'" r="7" fill="'+skin+'" stroke="'+dark+'" stroke-width="1.6"/></g>'};
+ var body="";
+ if(pose==="takbir"){
+   body='<path d="M50 112 L57 52 Q70 43 83 52 L90 112 Z" fill="'+color+'"/>'
+   +'<path d="M57 52 Q70 62 83 52 L85 74 Q70 82 55 74 Z" fill="#ffffff" opacity=".28"/>'
+   +arm(58,58,36,30,"arm-l")+arm(82,58,104,30,"arm-r")+head(70,30,true);
+ }else if(pose==="reading"){
+   body='<circle class="read-glow" cx="70" cy="34" r="24" fill="#fde68a"/>'
+   +'<path d="M50 112 L57 52 Q70 43 83 52 L90 112 Z" fill="'+color+'"/>'
+   +'<rect x="56" y="78" width="28" height="7" rx="3" fill="#fbbf24"/>'
+   +arm(58,58,68,72)+arm(82,58,72,72)+head(70,30,true)
+   +'<circle cx="70" cy="73" r="6" fill="'+skin+'" stroke="'+dark+'" stroke-width="1.6"/>';
+ }else if(pose==="ruku"){
+   body='<path d="M84 112 L86 62 L104 62 L106 112 Z" fill="'+color+'"/>'
+   +'<path d="M46 44 L104 40 L106 66 L50 70 Q40 58 46 44 Z" fill="'+color+'"/>'
+   +'<path d="M46 44 L104 40 L105 52 L48 56 Z" fill="#ffffff" opacity=".28"/>'
+   +arm(56,62,92,86)+head(34,50,false);
+ }else if(pose==="sujud"){
+   body='<path d="M44 104 Q58 62 96 58 L118 104 Z" fill="'+color+'"/>'
+   +'<path d="M96 58 L118 104 L96 104 Q88 78 96 58 Z" fill="#ffffff" opacity=".25"/>'
+   +'<line x1="52" y1="88" x2="26" y2="104" stroke="'+color+'" stroke-width="12" stroke-linecap="round"/>'
+   +'<circle cx="24" cy="105" r="7" fill="'+skin+'" stroke="'+dark+'" stroke-width="1.6"/>'
+   +head(40,94,false);
+ }else{ /* sitting */
+   body='<path d="M40 112 Q44 88 70 86 Q96 88 100 112 Z" fill="'+color+'"/>'
+   +'<path d="M54 92 L58 54 Q70 45 82 54 L86 92 Q70 99 54 92 Z" fill="'+color+'"/>'
+   +'<path d="M58 54 Q70 63 82 54 L83 72 Q70 79 57 72 Z" fill="#ffffff" opacity=".28"/>'
+   +arm(59,60,50,90)+arm(81,60,90,90)+'<g class="head-g">'+head(70,32,true)+'</g>';
+ }
+ return '<svg viewBox="0 0 140 122" role="img" aria-hidden="true">'
+ +'<rect x="4" y="4" width="132" height="114" rx="20" fill="'+bg+'"/>'
+ +'<path d="M70 10 Q112 26 112 62 L112 110 L28 110 L28 62 Q28 26 70 10 Z" fill="#ffffff" opacity=".55"/>'
+ +'<path d="M22 114 L118 114 L108 100 L32 100 Z" fill="#be123c"/>'
+ +'<path d="M34 110 L106 110 L100 103 L40 103 Z" fill="#f59e0b"/>'
+ +'<g class="pose-figure pose-'+pose+(extraClass?' '+extraClass:'')+'">'+body+'</g></svg>';
+}
+/* tayammum step icons */
+function handShape(x,y,s,flip){
+ return '<g transform="translate('+x+' '+y+') scale('+(flip?-s:s)+' '+s+')">'
+ +'<rect x="-17" y="-6" width="34" height="40" rx="14" fill="#ffd9b3" stroke="#c47f42" stroke-width="2.4"/>'
+ +'<rect x="-16" y="-26" width="8" height="24" rx="4" fill="#ffd9b3" stroke="#c47f42" stroke-width="2"/>'
+ +'<rect x="-6" y="-30" width="8" height="28" rx="4" fill="#ffd9b3" stroke="#c47f42" stroke-width="2"/>'
+ +'<rect x="4" y="-28" width="8" height="26" rx="4" fill="#ffd9b3" stroke="#c47f42" stroke-width="2"/>'
+ +'<rect x="13" y="-22" width="7" height="20" rx="3.5" fill="#ffd9b3" stroke="#c47f42" stroke-width="2"/>'
+ +'<ellipse cx="-20" cy="10" rx="7" ry="12" fill="#ffd9b3" stroke="#c47f42" stroke-width="2" transform="rotate(24 -20 10)"/></g>';
+}
+function taySVG(kind,bg){
+ var inner="";
+ if(kind==="niyyat"){
+   inner='<path d="M70 22 c-6-11-26-8-26 5 0 10 14 16 26 26 12-10 26-16 26-26 0-13-20-16-26-5z" fill="#ec4899"/>'
+   +handShape(42,86,.92,false)+handShape(98,86,.92,true)
+   +'<g fill="#f59e0b"><circle cx="26" cy="34" r="4"/><circle cx="114" cy="34" r="4"/><circle cx="70" cy="10" r="3.4"/></g>';
+ }else if(kind==="soil"){
+   inner='<path d="M14 112 Q34 76 70 74 Q106 76 126 112 Z" fill="#b45309"/>'
+   +'<path d="M28 104 Q48 84 70 83 Q94 84 112 104 Q70 94 28 104Z" fill="#d97706"/>'
+   +'<g fill="#92400e"><circle cx="44" cy="98" r="3.4"/><circle cx="70" cy="104" r="3.4"/><circle cx="96" cy="97" r="3.4"/><circle cx="58" cy="92" r="2.6"/><circle cx="84" cy="92" r="2.6"/></g>'
+   +handShape(46,62,.95,false)+handShape(94,62,.95,true);
+ }else if(kind==="face"){
+   inner='<ellipse cx="70" cy="62" rx="34" ry="42" fill="#ffd9b3" stroke="#c47f42" stroke-width="2.4"/>'
+   +'<path d="M36 52 Q40 18 70 17 Q100 18 104 52 Q88 34 70 34 Q52 34 36 52Z" fill="#5b3a1e"/>'
+   +'<circle cx="57" cy="62" r="3" fill="#33255c"/><circle cx="83" cy="62" r="3" fill="#33255c"/>'
+   +'<path d="M60 84 Q70 91 80 84" stroke="#b45309" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
+   +'<circle cx="47" cy="76" r="6" fill="#f9a8d4" opacity=".7"/><circle cx="93" cy="76" r="6" fill="#f9a8d4" opacity=".7"/>'
+   +handShape(26,58,.8,false)+handShape(114,58,.8,true)
+   +'<path d="M70 26 L70 44 M62 37 L70 45 L78 37" stroke="#0284c7" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+ }else{
+   var flip=(kind==="handL");
+   inner=handShape(58,72,1.25,flip)
+   +'<path d="M'+(flip?104:36)+' 34 Q70 16 '+(flip?36:104)+' 34" stroke="#0284c7" stroke-width="5" fill="none" stroke-linecap="round"/>'
+   +'<path d="M'+(flip?44:96)+' 24 L'+(flip?35:105)+' 35 L'+(flip?48:92)+' 42" stroke="#0284c7" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+   +handShape(flip?34:106,52,.72,!flip)
+   +'<rect x="'+(flip?18:96)+'" y="92" width="26" height="20" rx="7" fill="'+(flip?"#db2777":"#0284c7")+'"/>';
+ }
+ return '<svg viewBox="0 0 140 122" role="img" aria-hidden="true"><rect x="4" y="4" width="132" height="114" rx="20" fill="'+bg+'"/>'
+ +'<circle cx="70" cy="60" r="50" fill="#ffffff" opacity=".55"/>'+inner+'</svg>';
+}
+/* pick-item icons */
+function itemSVG(kind){
+ var inner="";
+ if(kind==="soil")inner='<path d="M8 68 Q26 34 50 32 Q74 34 92 68 Z" fill="#b45309"/><path d="M20 60 Q36 44 50 43 Q66 44 80 60 Q50 52 20 60Z" fill="#d97706"/><g fill="#92400e"><circle cx="36" cy="56" r="3"/><circle cx="54" cy="60" r="3"/><circle cx="66" cy="52" r="2.6"/></g>';
+ else if(kind==="stone")inner='<path d="M16 66 L26 34 L56 22 L84 38 L88 66 Z" fill="#94a3b8"/><path d="M26 34 L56 22 L62 46 L34 52 Z" fill="#cbd5e1"/><path d="M62 46 L84 38 L88 66 L58 66 Z" fill="#64748b"/>';
+ else if(kind==="sand")inner='<path d="M8 68 Q30 30 52 30 Q76 30 92 68 Z" fill="#fbbf24"/><path d="M24 58 Q40 42 52 42 Q66 42 78 58 Q52 50 24 58Z" fill="#fde68a"/><g fill="#d97706"><circle cx="38" cy="54" r="2.4"/><circle cx="56" cy="58" r="2.4"/><circle cx="66" cy="50" r="2"/></g>';
+ else if(kind==="gravel")inner='<g><ellipse cx="28" cy="58" rx="17" ry="12" fill="#a8a29e"/><ellipse cx="54" cy="48" rx="19" ry="14" fill="#d6d3d1"/><ellipse cx="76" cy="60" rx="16" ry="11" fill="#78716c"/><ellipse cx="42" cy="66" rx="15" ry="9" fill="#cbd5e1"/><ellipse cx="68" cy="68" rx="14" ry="8" fill="#e7e5e4"/></g>';
+ else if(kind==="clod")inner='<path d="M22 66 Q14 44 34 34 Q44 20 62 26 Q84 28 84 50 Q88 66 70 68 Z" fill="#92400e"/><path d="M34 34 Q48 30 56 42 Q44 50 34 44Z" fill="#b45309"/><path d="M58 52 Q70 46 78 54 Q68 62 58 58Z" fill="#78350f"/>';
+ else if(kind==="carpet")inner='<rect x="12" y="20" width="76" height="48" rx="6" fill="#be123c"/><rect x="19" y="27" width="62" height="34" rx="4" fill="none" stroke="#fbbf24" stroke-width="3"/><path d="M50 32 L62 44 L50 56 L38 44 Z" fill="#f59e0b"/><circle cx="50" cy="44" r="5" fill="#fdf2f8"/>';
+ else if(kind==="glass")inner='<path d="M30 14 L74 14 L68 68 L36 68 Z" fill="#bae6fd" opacity=".85" stroke="#38bdf8" stroke-width="3"/><path d="M38 22 L48 22 L44 58 L38 58Z" fill="#fff" opacity=".75"/>';
+ else if(kind==="water")inner='<path d="M50 10 Q76 42 76 56 Q76 72 50 72 Q24 72 24 56 Q24 42 50 10Z" fill="#38bdf8"/><path d="M38 52 Q38 64 48 66" stroke="#e0f2fe" stroke-width="5" fill="none" stroke-linecap="round"/>';
+ else inner='<path d="M42 12 L58 12 L58 24 Q68 30 68 44 L68 66 Q68 70 62 70 L38 70 Q32 70 32 66 L32 44 Q32 30 42 24Z" fill="#a7f3d0" stroke="#10b981" stroke-width="3"/><rect x="40" y="6" width="20" height="9" rx="3" fill="#059669"/><rect x="36" y="44" width="28" height="16" rx="4" fill="#ec4899"/>';
+ return '<svg viewBox="0 0 100 80" role="img" aria-hidden="true"><rect x="3" y="3" width="94" height="74" rx="16" fill="#f5f3ff"/>'+inner+'</svg>';
+}
+
+/* ================= questions (10 × 2 points) ================= */
+var TILE_COLORS=["#7c3aed","#db2777","#f97316","#0d9488","#0284c7","#9333ea","#e11d48","#16a34a"];
+var PAIR_COLORS=["#7c3aed","#db2777","#f97316","#0d9488","#0284c7"];
+var QUESTIONS=[
+{lesson:0,title:"مراحل نماز آیات را مرتب کن",intro:"روی کارت‌ها به ترتیب درست نماز آیات بزن تا شماره بگیرند.",sections:[
+ {id:"ord",type:"order",label:"مرتب‌کردنی تصویری",points:2,
+  prompt:"مراحل کامل نماز آیات را از اول تا آخر مرتب کن.",
+  hint:"روی هر کارت بزن تا شمارهٔ مرحله‌اش را بگیرد. برای تغییر، روی کارت شماره‌دار بزن تا برداشته شود.",
+  items:[
+   {pose:"takbir",color:"#7c3aed",bg:"#ede9fe",cap:"نیّت و تکبیرةالاحرام",desc:"نماز را با نیّت شروع می‌کنیم و «الله اکبر» می‌گوییم."},
+   {pose:"reading",color:"#db2777",bg:"#fce7f3",cap:"خواندن حمد در رکعت اول",desc:"در رکعت اول، سورهٔ حمد را می‌خوانیم."},
+   {pose:"ruku",color:"#f97316",bg:"#ffedd5",verse:"بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِیم",cap:"رکوع اول",desc:"بخش اول سورهٔ توحید را می‌خوانیم و به رکوع می‌رویم."},
+   {pose:"ruku",color:"#0d9488",bg:"#ccfbf1",verse:"قُلْ هُوَ اللَّهُ أَحَدٌ",cap:"رکوع دوم",desc:"بخش دوم سورهٔ توحید را می‌خوانیم و به رکوع می‌رویم."},
+   {pose:"ruku",color:"#0284c7",bg:"#e0f2fe",verse:"اللَّهُ الصَّمَدُ",cap:"رکوع سوم",desc:"بخش سوم سورهٔ توحید را می‌خوانیم و به رکوع می‌رویم."},
+   {pose:"ruku",color:"#9333ea",bg:"#f3e8ff",verse:"لَمْ یَلِدْ وَلَمْ یُولَدْ",cap:"رکوع چهارم",desc:"بخش چهارم سورهٔ توحید را می‌خوانیم و به رکوع می‌رویم."},
+   {pose:"ruku",color:"#e11d48",bg:"#ffe4e6",verse:"وَلَمْ یَکُنْ لَهُ کُفُواً أَحَدٌ",cap:"رکوع پنجم",desc:"بخش پنجم سورهٔ توحید را می‌خوانیم و به رکوع می‌رویم."},
+   {pose:"sujud",color:"#16a34a",bg:"#dcfce7",cap:"دو سجدهٔ رکعت اول",desc:"بعد از پنج رکوع، دو سجده انجام می‌دهیم."},
+   {pose:"reading",color:"#b45309",bg:"#fef3c7",cap:"رکعت دوم مثل رکعت اول",desc:"حمد و توحید در پنج بخش و پنج رکوع و دو سجدهٔ آن."},
+   {pose:"sitting",color:"#0e7490",bg:"#cffafe",cap:"تشهّد و سلام",desc:"در پایان، تشهّد می‌خوانیم و سلام می‌دهیم."}
+  ]}
+]},
+{lesson:0,title:"شرایط نماز آیات",intro:"هر بخش را کامل کن؛ پاسخ‌ها در پایان در کارنامه دیده می‌شوند.",sections:[
+ {id:"match",type:"match",label:"بخش الف · وصل‌کردنی",points:1,
+  prompt:"هر مورد را به پاسخ درستش وصل کن.",
+  hint:"اول روی یک مورد از ستون راست بزن، بعد روی پاسخ آن در ستون چپ. برای تغییر، روی مورد وصل‌شده بزن.",
+  pairs:[["خورشیدگرفتگی","کسوف"],["ماه‌گرفتگی","خسوف"],["زلزله","از اتفاق‌های ترسناکی که نماز آیات دارد"],
+         ["ابراهیم","پسر پیامبر (ص)"],["سیل و رعدوبرق ترسناک","نماز آیات واجب است"]]},
+ {id:"scr",type:"scramble",label:"بخش ب · حروف درهم‌ریخته",points:1,
+  prompt:"با حروف درهم‌ریخته، جای خالی را پر کن.",
+  hint:"روی حروف به ترتیب درست بزن تا کلمه ساخته شود.",
+  words:[
+   {sentence:"سوره‌ای که در نماز آیات به پنج قسمت تقسیم می‌کنیم سورهٔ ___ است.",word:"توحید"},
+   {sentence:"خورشیدگرفتگی نشانهٔ ___ خداست و به غم و شادی کسی ربطی ندارد.",word:"قدرت"}]}
+]},
+{lesson:1,title:"با همسایه چگونه رفتار کنیم؟",intro:"رفتار درست با همسایه را پیدا کن و وصل کن.",sections:[
+ {id:"match",type:"match",label:"وصل‌کردنی",points:2,
+  prompt:"هر موقعیت را به رفتار درستش وصل کن.",
+  hint:"اول روی یک موقعیت از ستون راست بزن، بعد روی رفتار درست آن در ستون چپ. برای تغییر، روی مورد وصل‌شده بزن.",
+  pairs:[["همسایه بیمار است","به عیادت او می‌رویم"],
+         ["شب دیر به خانه رسیدیم","آرام و بی‌صدا از پله‌ها می‌رویم"],
+         ["صدای تلویزیون همسایه بلند است","مؤدّبانه خواهش می‌کنیم کم کند"],
+         ["همسایه به کمک نیاز دارد","به او کمک می‌کنیم"],
+         ["همسایه پیر است","با احترام و مهربانی رفتار می‌کنیم"]]}
+]},
+{lesson:1,title:"سخن پیامبر (ص) دربارهٔ همسایه",intro:"به پرسش‌ها پاسخ بده و جای خالی‌ها را پر کن.",sections:[
+ {id:"mcq",type:"mcq",label:"بخش الف · چهارگزینه‌ای",points:1,
+  prompt:"گزینهٔ درست را انتخاب کن.",
+  subs:[
+   {q:"چه کسانی سخن پیامبر (ص) را سه بار در مسجد تکرار کردند؟",
+    options:["حضرت علی (ع)، عمّار و مقداد","حضرت علی (ع)، ابوذر و سلمان","ابوذر، سلمان و بلال","حضرت علی (ع)، ابوذر و عمّار"],correct:1},
+   {q:"آن مرد چرا نزد پیامبر (ص) شکایت برد؟",
+    options:["همسایه‌اش به سفر رفته بود.","همسایه‌اش مهمان زیادی داشت.","سر و صدای همسایه روز و شب آرامش را از او گرفته بود.","همسایه‌اش درِ خانه‌اش را بسته بود."],correct:2}]},
+ {id:"scr",type:"scramble",label:"بخش ب · حروف درهم‌ریخته",points:1,
+  prompt:"با حروف درهم‌ریخته، جای خالی را پر کن.",
+  hint:"روی حروف به ترتیب درست بزن تا کلمه ساخته شود.",
+  words:[
+   {sentence:"هر کس همسایه‌اش از شرّ او در امان نباشد، ___ نیست.",word:"مؤمن"},
+   {sentence:"به همسایهٔ دور و نزدیک ___ کنید.",word:"نیکی"}]}
+]},
+{lesson:2,title:"حرمی با دو گنبد را بشناس",intro:"هر نام را به توضیح درستش وصل کن.",sections:[
+ {id:"match",type:"match",label:"وصل‌کردنی",points:2,
+  prompt:"هر مورد را به پاسخ درستش وصل کن.",
+  hint:"اول روی یک مورد از ستون راست بزن، بعد روی پاسخ آن در ستون چپ. برای تغییر، روی مورد وصل‌شده بزن.",
+  pairs:[["امام موسی کاظم (ع)","امام هفتم"],
+         ["امام جواد (ع)","امام نهم"],
+         ["کاظمین","شهر حرم با دو گنبد"],
+         ["بین‌الحرمین","خیابان میان حرم امام حسین (ع) و حضرت عبّاس (ع) در کربلا"],
+         ["هارون‌الرّشید","امام کاظم (ع) را ۱۴ سال زندانی کرد"]]}
+]},
+{lesson:2,title:"مهربانی و بخشش امام کاظم (ع)",intro:"درست یا نادرست بودن جمله‌ها را مشخص کن و جای خالی‌ها را پر کن.",sections:[
+ {id:"tf",type:"tf",label:"بخش الف · درست یا نادرست",points:1,
+  prompt:"برای هر جمله، «درست» یا «نادرست» را انتخاب کن.",
+  items:[
+   {text:"کارگر، خوشه‌های خرما را پشت دیوار انداخته بود.",correct:true},
+   {text:"امام کاظم (ع) جلوی همه، آبروی کارگر را برد.",correct:false},
+   {text:"امام از کارگرِ دیگر خواست ماجرا را برای کسی تعریف نکند.",correct:true},
+   {text:"در آیهٔ ۱۳۴ سورهٔ آل‌عمران، نیکوکاران کسانی هستند که خشم خود را فرو می‌برند و خطای دیگران را می‌بخشند.",correct:true},
+   {text:"حرم با دو گنبد در شهر مشهد است.",correct:false}]},
+ {id:"scr",type:"scramble",label:"بخش ب · حروف درهم‌ریخته",points:1,
+  prompt:"با حروف درهم‌ریخته، جای خالی را پر کن.",
+  hint:"روی حروف به ترتیب درست بزن تا کلمه ساخته شود.",
+  words:[
+   {sentence:"حرم با دو گنبد در شهر ___ است.",word:"کاظمین"},
+   {sentence:"نیکوکاران ___ خود را فرو می‌برند.",word:"خشم"}]}
+]},
+{lesson:3,title:"مراحل تیمّم و چیزهایی که تیمّم روی آن‌ها درست است",intro:"مراحل تیمّم را مرتب کن و موردهای درست را انتخاب کن.",sections:[
+ {id:"ord",type:"order",label:"بخش الف · مرتب‌کردنی تصویری",points:1,
+  prompt:"مراحل تیمّم را به ترتیب درست مرتب کن.",
+  hint:"روی هر کارت بزن تا شمارهٔ مرحله‌اش را بگیرد. برای تغییر، روی کارت شماره‌دار بزن تا برداشته شود.",
+  items:[
+   {tay:"niyyat",bg:"#e0f2fe",cap:"نیّت کردن",desc:"برای رضای خدا تیمّم می‌کنیم."},
+   {tay:"soil",bg:"#fef3c7",cap:"زدن کف هر دو دست بر خاک پاک",desc:"کف هر دو دست را روی خاک پاک می‌زنیم."},
+   {tay:"face",bg:"#fce7f3",cap:"مسح صورت",desc:"از بالای پیشانی تا ابروها دست می‌کشیم."},
+   {tay:"handR",bg:"#dcfce7",cap:"مسح پشت دست راست",desc:"از مچ تا سر انگشتان دست راست."},
+   {tay:"handL",bg:"#f3e8ff",cap:"مسح پشت دست چپ",desc:"از مچ تا سر انگشتان دست چپ."}
+  ]},
+ {id:"pick",type:"pick",label:"بخش ب · انتخاب‌کردنی",points:1,
+  prompt:"دقیقاً ۵ موردی را انتخاب کن که تیمّم روی آن‌ها صحیح است.",
+  hint:"روی ۵ مورد بزن. برای برداشتن یک مورد، دوباره روی آن بزن.",
+  items:[
+   {icon:"soil",label:"خاک پاک",correct:true},{icon:"stone",label:"سنگ",correct:true},
+   {icon:"sand",label:"شن",correct:true},{icon:"gravel",label:"ریگ",correct:true},
+   {icon:"clod",label:"کلوخ",correct:true},{icon:"carpet",label:"فرش",correct:false},
+   {icon:"glass",label:"شیشه",correct:false},{icon:"water",label:"آب",correct:false},
+   {icon:"plastic",label:"پلاستیک",correct:false}]}
+]},
+{lesson:3,title:"چه وقت تیمّم می‌کنیم؟",intro:"درست یا نادرست بودن جمله‌ها را مشخص کن و به پرسش‌های وضو پاسخ بده.",sections:[
+ {id:"tf",type:"tf",label:"بخش الف · درست یا نادرست",points:1,
+  prompt:"برای هر جمله، «درست» یا «نادرست» را انتخاب کن.",
+  items:[
+   {text:"اگر آب نباشد، نماز خواندن لازم نیست.",correct:false},
+   {text:"اگر آب برای بدن ضرر داشته باشد، تیمّم می‌کنیم.",correct:true},
+   {text:"اگر وقت کم باشد و با وضو نماز قضا شود، تیمّم می‌کنیم.",correct:true},
+   {text:"تیمّم روی فرش صحیح است.",correct:false},
+   {text:"نماز در کوهستان هم باید خوانده شود.",correct:true}]},
+ {id:"mcq",type:"mcq",label:"بخش ب · چهارگزینه‌ای وضو",points:1,
+  prompt:"گزینهٔ درست را انتخاب کن.",
+  subs:[
+   {q:"اولین مرحلهٔ وضو چیست؟",options:["شستن صورت","مسح سر","نیّت","شستن دست راست"],correct:2},
+   {q:"بعد از شستن دست چپ در وضو چه می‌کنیم؟",options:["مسح پاها","مسح سر","شستن صورت","شستن دست راست"],correct:1}]}
+]},
+{lesson:4,title:"خانواده و دوست امام رضا (ع)",intro:"هر نام را به توضیح درستش وصل کن.",sections:[
+ {id:"match",type:"match",label:"وصل‌کردنی",points:2,
+  prompt:"هر مورد را به پاسخ درستش وصل کن.",
+  hint:"اول روی یک مورد از ستون راست بزن، بعد روی پاسخ آن در ستون چپ. برای تغییر، روی مورد وصل‌شده بزن.",
+  pairs:[["امام موسی کاظم (ع)","پدر امام رضا (ع)"],
+         ["نجمه خاتون","مادر امام رضا (ع)"],
+         ["حضرت معصومه (س)","خواهر امام رضا (ع)"],
+         ["امام جواد (ع)","فرزند امام رضا (ع)"],
+         ["دعبل خزاعی","شاعر و دوست امام رضا (ع)"]]}
+]},
+{lesson:4,title:"امام رضا (ع) را بهتر بشناسیم",intro:"درست یا نادرست بودن جمله‌ها را مشخص کن و جای خالی‌ها را پر کن.",sections:[
+ {id:"tf",type:"tf",label:"بخش الف · درست یا نادرست",points:1,
+  prompt:"برای هر جمله، «درست» یا «نادرست» را انتخاب کن.",
+  items:[
+   {text:"امام رضا (ع) امام هشتم است.",correct:true},
+   {text:"حضرت معصومه (س) در مشهد دفن شده است.",correct:false},
+   {text:"مأمون دوست صمیمی امام رضا (ع) بود.",correct:false},
+   {text:"لقب امام رضا (ع) «رئوف» یعنی بسیار مهربان.",correct:true},
+   {text:"مأمون امام رضا (ع) را از مدینه به خراسان آورد تا او را زیر نظر داشته باشد.",correct:true}]},
+ {id:"scr",type:"scramble",label:"بخش ب · حروف درهم‌ریخته",points:1,
+  prompt:"با حروف درهم‌ریخته، جای خالی را پر کن.",
+  hint:"روی حروف به ترتیب درست بزن تا کلمه ساخته شود.",
+  words:[
+   {sentence:"شاعری که برای امام رضا (ع) شعر گفت، ___ نام داشت.",word:"دعبل"},
+   {sentence:"حاکم عبّاسی که امام رضا (ع) را به خراسان آورد، ___ بود.",word:"مأمون"}]}
+]}
+];
+
+
+/* ===== Part A: 5 driving MCQs (1 point each, one per lesson) ===== */
+var DRIVE_QUESTIONS=[
+ {lesson:0,q:"نماز آیات چند رکعت و چند رکوع دارد؟",
+  options:["دو رکعت و ده رکوع","دو رکعت و دو رکوع","چهار رکعت و ده رکوع","یک رکعت و پنج رکوع"],correct:0},
+ {lesson:1,q:"چه کسانی سخن پیامبر (ص) را سه بار در مسجد تکرار کردند؟",
+  options:["حضرت علی (ع)، ابوذر و سلمان","ابوذر، سلمان و بلال",
+           "حضرت علی (ع)، حمزه و ابوذر","سلمان، بلال و عمّار"],correct:0},
+ {lesson:2,q:"لقب «کاظم» به چه معناست؟",
+  options:["فروبرندهٔ خشم","بخشنده","دانا","شجاع"],correct:0},
+ {lesson:3,q:"وقتی آب برای وضو نیست یا آب برای بدن ضرر دارد، چه می‌کنیم؟",
+  options:["تیمّم می‌کنیم.","نماز نمی‌خوانیم.","صبر می‌کنیم تا آب پیدا شود.","فقط دعا می‌خوانیم."],correct:0},
+ {lesson:4,q:"حرم امام رضا (ع) در کدام شهر است؟",
+  options:["مشهد","قم","کاظمین","کربلا"],correct:0}
+];
+/* ===== Part B: 5 big questions (3 points each, 3 sections × 1) ===== */
+function secOf(qi,si,label){var sec=QUESTIONS[qi].sections[si];sec.points=1;sec.label=label;return sec}
+var BIG_QUESTIONS=[
+ {lesson:0,title:"نماز آیات را کامل انجام بده",
+  intro:"مراحل نماز آیات را مرتب کن، شرایط آن را وصل کن و جای خالی‌ها را پر کن.",
+  sections:[secOf(0,0,"بخش الف · مرتب‌کردنی تصویری"),secOf(1,0,"بخش ب · وصل‌کردنی"),secOf(1,1,"بخش ج · حروف درهم‌ریخته")]},
+ {lesson:1,title:"حق همسایه را بشناس",
+  intro:"رفتار درست با همسایه را وصل کن، جمله‌ها را بررسی کن و جای خالی‌ها را پر کن.",
+  sections:[secOf(2,0,"بخش الف · وصل‌کردنی"),
+   {id:"tf",type:"tf",label:"بخش ب · درست یا نادرست",points:1,
+    prompt:"برای هر جمله، «درست» یا «نادرست» را انتخاب کن.",
+    items:[
+     {text:"مرد از سر و صدای همسایه نزد پیامبر (ص) شکایت برد.",correct:true},
+     {text:"بازی پر سر و صدا کنار خانهٔ همسایهٔ بیمار کار درستی است.",correct:false},
+     {text:"در آیهٔ ۳۶ سورهٔ نساء، به نیکی به همسایهٔ دور و نزدیک سفارش شده است.",correct:true},
+     {text:"اگر همسایه چیزی خواست و داشتیم، در اختیارش می‌گذاریم.",correct:true},
+     {text:"شب‌ها برای اینکه همسایه بیدار شود، بلند حرف می‌زنیم.",correct:false}]},
+   {id:"sent",type:"sentence",label:"بخش ج · جمله‌سازی",points:1,
+    prompt:"تکه‌های جملهٔ مهم درس را به ترتیب درست کنار هم بچین.",
+    hint:"روی تکه‌ها به ترتیب درست بزن؛ جمله‌ات در حباب گفت‌وگو دیده می‌شود.",
+    pieces:["هر کس","همسایه‌اش از شرّ او","در امان نباشد","مؤمن نیست"]}]},
+ {lesson:2,title:"حرمی با دو گنبد و مهربانی امام کاظم (ع)",
+  intro:"نام‌ها را وصل کن، جمله‌ها را بررسی کن و جای خالی‌ها را پر کن.",
+  sections:[secOf(4,0,"بخش الف · وصل‌کردنی"),secOf(5,0,"بخش ب · درست یا نادرست"),secOf(5,1,"بخش ج · حروف درهم‌ریخته")]},
+ {lesson:3,title:"بازی وضو و تیمّم در کوهستان",
+  intro:"مراحل وضو و تیمّم را مرتب کن، موردهای صحیح تیمّم را انتخاب کن و جمله‌ها را بررسی کن.",
+  sections:[
+   {id:"wt",type:"wt",label:"بخش الف · بازی وضو و تیمّم",points:1.2,
+    prompt:"مراحل وضو و تیمّم را به ترتیب درست مرتب کن؛ با هر کارت، بخش مربوط در بدن روشن می‌شود.",
+    hint:"روی کارت‌ها به ترتیب درست بزن. برای تغییر، روی کارت شماره‌دار بزن تا برداشته شود.",
+    wudu:[
+     {cap:"نیّت کردن",part:"heart",icon:"niyyat",bg:"#fce7f3"},
+     {cap:"شستن صورت",part:"face",icon:"face",bg:"#e0f2fe"},
+     {cap:"شستن دست راست",part:"handR",icon:"handR",bg:"#dcfce7"},
+     {cap:"شستن دست چپ",part:"handL",icon:"handL",bg:"#f3e8ff"},
+     {cap:"مسح سر",part:"head",icon:"face",bg:"#fef3c7"},
+     {cap:"مسح پای راست",part:"footR",icon:"water",bg:"#ccfbf1"},
+     {cap:"مسح پای چپ",part:"footL",icon:"water",bg:"#ffe4e6"}],
+    tay:[
+     {cap:"نیّت کردن",part:"heart",icon:"niyyat",bg:"#fce7f3"},
+     {cap:"زدن کف هر دو دست بر خاک پاک",part:"hands",icon:"soil",bg:"#fef3c7"},
+     {cap:"مسح صورت از بالای پیشانی تا ابروها",part:"face",icon:"face",bg:"#e0f2fe"},
+     {cap:"مسح پشت دست راست از مچ تا سر انگشتان",part:"handR",icon:"handR",bg:"#dcfce7"},
+     {cap:"مسح پشت دست چپ از مچ تا سر انگشتان",part:"handL",icon:"handL",bg:"#f3e8ff"}]},
+   secOf(6,1,"بخش ب · انتخاب‌کردنی"),
+   {id:"tf",type:"tf",label:"بخش ج · درست یا نادرست",points:0.8,
+    prompt:"برای هر جمله، «درست» یا «نادرست» را انتخاب کن.",
+    items:[
+     {text:"اگر آب نباشد، نماز خواندن لازم نیست.",correct:false},
+     {text:"اگر آب برای بدن ضرر داشته باشد، تیمّم می‌کنیم.",correct:true},
+     {text:"اگر وقت کم باشد و با وضو نماز قضا شود، تیمّم می‌کنیم.",correct:true},
+     {text:"نماز در کوهستان هم باید خوانده شود.",correct:true}]}]},
+ {lesson:4,title:"دیدار دوست؛ امام رضا (ع)",
+  intro:"نام‌های خانوادهٔ امام رضا (ع) را روی گلبرگ‌ها بگذار، جمله‌ها را بررسی کن و جای خالی‌ها را پر کن.",
+  sections:[
+   {id:"flower",type:"flower",label:"بخش الف · بازی گل خانوادهٔ امام رضا (ع)",points:1,
+    prompt:"هر نام را روی گلبرگ درستش بگذار.",
+    hint:"اول روی یک نام بزن، بعد روی گلبرگ آن. برای برداشتن نام، روی گلبرگ پر بزن.",
+    petals:["پدر","مادر","خواهر","برادر","فرزند"],
+    names:["امام موسی کاظم (ع)","نجمه خاتون","حضرت معصومه (س)","عبّاس","امام جواد (ع)"]},
+   secOf(9,0,"بخش ب · درست یا نادرست"),secOf(9,1,"بخش ج · حروف درهم‌ریخته")]}
+];
+/* ===== Part B paging: one section per page (16 pages) ===== */
+var PAGES=[
+ {qi:0,si:0},{qi:0,si:1},{qi:0,si:2},
+ {qi:1,si:0},{qi:1,si:1},{qi:1,si:2},
+ {qi:2,si:0},{qi:2,si:1},{qi:2,si:2},
+ {qi:3,si:0,game:"wudu",label:"بخش الف · بازی وضو",points:0.7,
+  prompt:"مراحل وضو را به ترتیب درست مرتب کن؛ با هر کارت، بخش مربوط در بدن روشن می‌شود."},
+ {qi:3,si:0,game:"tay",label:"بخش ب · بازی تیمّم",points:0.5,
+  prompt:"مراحل تیمّم را به ترتیب درست مرتب کن؛ با هر کارت، بخش مربوط در بدن روشن می‌شود."},
+ {qi:3,si:1,label:"بخش ج · انتخاب‌کردنی"},
+ {qi:3,si:2,label:"بخش د · درست یا نادرست"},
+ {qi:4,si:0},{qi:4,si:1},{qi:4,si:2}
+];
+function pageSection(pg){return BIG_QUESTIONS[pg.qi].sections[pg.si]}
+function pageComplete(idx){
+ var pg=PAGES[idx],sec=pageSection(pg);
+ if(pg.game)return state.answers.big[pg.qi][sec.id][pg.game].length===sec[pg.game].length;
+ return sectionComplete(pg.qi,sec);
+}
+/* ================= state ================= */
+var LS_KEY="hedieh4-8-arzeshyabi-v2";
+var state=null, modal=null, reportPNG=null, confettiDone=false, viewingReport=false, warnChecked=false;
+function emptyAnswer(sec){
+ if(sec.type==="order")return[];
+ if(sec.type==="match")return{};
+ if(sec.type==="scramble")return sec.words.map(function(){return[]});
+ if(sec.type==="mcq")return sec.subs.map(function(){return null});
+ if(sec.type==="tf")return sec.items.map(function(){return null});
+ if(sec.type==="pick")return[];
+ if(sec.type==="wt")return{wudu:[],tay:[]};
+ if(sec.type==="flower")return{};
+ if(sec.type==="sentence")return[];
+ return null;
+}
+function makeShuffles(){
+ var sh={};
+ DRIVE_QUESTIONS.forEach(function(d,i){
+   sh["drive_"+i]=shuffle(d.options.map(function(_,j){return j}));
+ });
+ BIG_QUESTIONS.forEach(function(q,qi){q.sections.forEach(function(sec){
+  var key=qi+"_"+sec.id,idx;
+  if(sec.type==="order"){
+    idx=sec.items.map(function(_,i){return i});
+    var tries=0;
+    do{sh[key]=shuffle(idx);tries++}
+    while(tries<40 && sh[key].filter(function(v,i){return v===i}).length>Math.max(1,Math.floor(idx.length/4)));
+  }else if(sec.type==="match"){
+    idx=sec.pairs.map(function(_,i){return i});
+    do{sh[key]=shuffle(idx)}while(sh[key].every(function(v,i){return v===i}));
+  }else if(sec.type==="scramble"){
+    sh[key]=sec.words.map(function(w){
+      var letters=w.word.split(""),t=0,out;
+      do{out=shuffle(letters);t++}while(t<40&&out.join("")===w.word);
+      return out;
+    });
+  }else if(sec.type==="mcq"){
+    sh[key]=sec.subs.map(function(s){return shuffle(s.options.map(function(_,i){return i}))});
+  }else if(sec.type==="pick"){
+    sh[key]=shuffle(sec.items.map(function(_,i){return i}));
+  }else if(sec.type==="wt"){
+    sh[key]={wudu:shuffle(sec.wudu.map(function(_,i){return i})),
+             tay:shuffle(sec.tay.map(function(_,i){return i}))};
+  }else if(sec.type==="flower"){
+    sh[key]=shuffle(sec.names.map(function(_,i){return i}));
+  }else if(sec.type==="sentence"){
+    sh[key]=shuffle(sec.pieces.map(function(_,i){return i}));
+  }
+ })});
+ return sh;
+}
+function newState(name){
+ var big={};
+ BIG_QUESTIONS.forEach(function(q,qi){big[qi]={};q.sections.forEach(function(sec){big[qi][sec.id]=emptyAnswer(sec)})});
+ return {v:3,name:name||"",phase:"start",current:0,page:0,driveIndex:0,
+         answers:{drive:[null,null,null,null,null],big:big},
+         shuffles:makeShuffles(),stars:0,
+         finished:false,finishDate:null,muted:false};
+}
+function save(){try{localStorage.setItem(LS_KEY,JSON.stringify(state))}catch(e){}}
+function load(){
+ try{var raw=localStorage.getItem(LS_KEY);if(!raw)return null;
+  var s=JSON.parse(raw);
+  if(!s||!s.answers||!s.answers.big||!s.shuffles)return null;
+  if(s.v===2){
+    /* migrate B4/B5 to wudu-tayammum + flower games, keeping the attempt */
+    var b4=s.answers.big[3]||{},b5=s.answers.big[4]||{};
+    s.answers.big[3]={wt:{wudu:[],tay:(b4.ord||[]).slice()},
+                      pick:b4.pick||[],tf:(b4.tf||[]).slice(0,4)};
+    while(s.answers.big[3].tf.length<4)s.answers.big[3].tf.push(null);
+    var flower={};
+    if(b5.match){Object.keys(b5.match).forEach(function(k){
+      var petal=Number(k),name=b5.match[k];
+      if(petal<3||petal===3)flower[petal===3?4:petal]=name===3?4:name;
+    })}
+    s.answers.big[4]={flower:flower,tf:b5.tf||[null,null,null,null,null],scr:b5.scr||[[],[]]};
+    var fresh=makeShuffles();
+    s.shuffles["3_wt"]=fresh["3_wt"];s.shuffles["4_flower"]=fresh["4_flower"];
+    s.v=3;state=s;save();
+  }
+  if(s.v!==3)return null;
+  if(s.answers.big[1]&&!s.answers.big[1].sent){
+    s.answers.big[1].sent=[];delete s.answers.big[1].scr;
+    s.shuffles["1_sent"]=makeShuffles()["1_sent"];
+    state=s;save();
+  }
+  if(typeof s.page!=="number"||isNaN(s.page)){
+    var cur=Math.max(0,Math.min(BIG_QUESTIONS.length-1,s.current||0));
+    s.page=PAGES.findIndex(function(pg){return pg.qi===cur});
+    if(s.page<0)s.page=0;
+  }
+  s.page=Math.max(0,Math.min(PAGES.length-1,s.page));
+  s.current=PAGES[s.page].qi;
+  return s;
+ }catch(e){return null}
+}
+function hasProgress(){
+ if(state.finished)return true;
+ if(state.answers.drive.some(function(v){return v!==null}))return true;
+ return BIG_QUESTIONS.some(function(q,qi){return q.sections.some(function(sec){
+   var a=state.answers.big[qi][sec.id];
+   if(a&&a.wudu)return a.wudu.length>0||a.tay.length>0;
+   if(Array.isArray(a))return a.some(function(v){return v!==null&&(!Array.isArray(v)||v.length>0)});
+   return Object.keys(a).length>0;
+ })});
+}
+/* ================= scoring ================= */
+function sectionComplete(qi,sec){
+ var a=state.answers.big[qi][sec.id];
+ if(sec.type==="order")return a.length===sec.items.length;
+ if(sec.type==="match")return Object.keys(a).length===sec.pairs.length;
+ if(sec.type==="scramble")return sec.words.every(function(w,i){return a[i].length===w.word.length});
+ if(sec.type==="mcq")return a.every(function(v){return v!==null});
+ if(sec.type==="tf")return a.every(function(v){return v!==null});
+ if(sec.type==="pick")return a.length===5;
+ if(sec.type==="wt")return a.wudu.length===sec.wudu.length&&a.tay.length===sec.tay.length;
+ if(sec.type==="flower")return Object.keys(a).length===5;
+ if(sec.type==="sentence")return a.length===sec.pieces.length;
+ return false;
+}
+function sectionScore(qi,sec){
+ var a=state.answers.big[qi][sec.id],got=0;
+ if(sec.type==="order"){
+   a.forEach(function(id,pos){if(id===pos)got++});
+   return got/sec.items.length*sec.points;
+ }
+ if(sec.type==="match"){
+   sec.pairs.forEach(function(_,i){if(a[i]===i)got++});
+   return got/sec.pairs.length*sec.points;
+ }
+ if(sec.type==="scramble"){
+   var tiles=state.shuffles[qi+"_"+sec.id];
+   sec.words.forEach(function(w,i){
+     var built=a[i].map(function(t){return tiles[i][t]}).join("");
+     if(built===w.word)got++;
+   });
+   return got/sec.words.length*sec.points;
+ }
+ if(sec.type==="mcq"){
+   sec.subs.forEach(function(s,i){if(a[i]===s.correct)got++});
+   return got/sec.subs.length*sec.points;
+ }
+ if(sec.type==="tf"){
+   sec.items.forEach(function(it,i){if(a[i]===it.correct)got++});
+   return got/sec.items.length*sec.points;
+ }
+ if(sec.type==="pick"){
+   a.forEach(function(id){if(sec.items[id].correct)got++});
+   return got/5*sec.points;
+ }
+ if(sec.type==="wt"){
+   a.wudu.forEach(function(id,pos){if(id===pos)got++});
+   a.tay.forEach(function(id,pos){if(id===pos)got++});
+   return got*0.1;
+ }
+ if(sec.type==="flower"){
+   sec.petals.forEach(function(_,i){if(a[i]===i)got++});
+   return got/5*sec.points;
+ }
+ if(sec.type==="sentence"){
+   a.forEach(function(id,pos){if(id===pos)got++});
+   return got*0.25;
+ }
+ return 0;
+}
+function bigScore(qi){
+ return BIG_QUESTIONS[qi].sections.reduce(function(s,sec){return s+sectionScore(qi,sec)},0);
+}
+function driveScore(li){return state.answers.drive[li]===DRIVE_QUESTIONS[li].correct?1:0}
+function lessonScore(li){return driveScore(li)+bigScore(li)}
+function totalScore(){var t=0;for(var i=0;i<5;i++)t+=lessonScore(i);return Math.round(t*10)/10}
+function levelOf(t){
+ if(t>=18)return{label:"عالی",stars:5,msg:"آفرین! درس‌های هدیه‌های آسمان را خیلی خوب یاد گرفته‌ای."};
+ if(t>=15)return{label:"خیلی خوب",stars:4,msg:"آفرین! بیشتر نکته‌های درس‌ها را خوب یاد گرفته‌ای."};
+ if(t>=12)return{label:"خوب",stars:3,msg:"خوب پیش رفته‌ای؛ با کمی تمرین، باز هم بهتر می‌شوی."};
+ if(t>=9)return{label:"قابل قبول",stars:2,msg:"تلاشت خوب بود؛ درس‌ها را یک بار دیگر مرور کن تا بهتر یاد بگیری."};
+ return{label:"نیاز به تلاش بیشتر",stars:1,msg:"ناامید نشو؛ درس‌ها را با دقّت مرور کن و دوباره تمرین کن."};
+}
+function lessonFeedback(sc){
+ if(sc>=3.5)return "خیلی خوب؛ آفرین، این درس را خوب یاد گرفته‌ای";
+ if(sc>=2.5)return "خوب؛ با کمی مرور، کامل‌تر می‌شود";
+ if(sc>=1.5)return "قابل قبول؛ این درس را دوباره مرور کن";
+ return "نیاز به تلاش بیشتر؛ با کمک آموزگار دوباره تمرین کن";
+}
+function overallFeedback(){
+ var scores=LESSONS.map(function(_,li){return Math.round(lessonScore(li)*10)/10});
+ var mx=Math.max.apply(null,scores),mn=Math.min.apply(null,scores);
+ function names(v){return LESSONS.filter(function(_,li){return scores[li]===v})
+   .map(function(L){return "درس "+fa(L.num)+" «"+L.title+"»"}).join(" و ")}
+ if(mx===mn){
+   if(mx>=3.5)return "آفرین "+state.name+"! در همهٔ درس‌های هدیه‌های آسمان عملکردی یکدست و خیلی خوب داشتی و نکته‌های هر پنج درس را خوب یاد گرفته‌ای. همین‌طور با علاقه ادامه بده؛ تو می‌توانی در همهٔ درس‌ها بدرخشی.";
+   return "تلاشت در همهٔ درس‌ها یکدست بود و این نشان می‌دهد با حوصله به همهٔ سؤال‌ها پاسخ داده‌ای. با مرور دوبارهٔ درس‌ها و تمرین بیشتر، در ارزشیابی بعدی حتماً بهتر می‌شوی؛ به تلاشت ادامه بده.";
+ }
+ return "آفرین "+state.name+"! بهترین عملکردت در "+names(mx)+" بود و این درس را خوب یاد گرفته‌ای. "
+  +names(mn)+" نیاز به مرور بیشتری دارد؛ آن را یک بار دیگر با دقّت بخوان و تمرین کن تا مثل درس‌های دیگر در آن هم بدرخشی. "
+  +"با همین تلاش و علاقه، روزبه‌روز پیشرفت می‌کنی.";
+}
+function shamsiDate(iso){
+ try{return new Intl.DateTimeFormat("fa-IR",{weekday:"long",day:"numeric",month:"long",year:"numeric"})
+   .format(iso?new Date(iso):new Date())}
+ catch(e){return "";}
+}
+/* ================= render: start ================= */
+function renderStart(){
+ var prog=hasProgress()||state.phase!=="start",nameOk=state.name.trim().length>0;
+ $("#app").innerHTML=
+  '<div class="banner">'+bannerSVG(0)+'</div>'
+ +'<div class="card"><h1>ارزشیابی هدیه‌های آسمان</h1>'
+ +'<p class="subtitle">درس‌های ۴ تا ۸ · هر درس ۴ امتیاز · جمع کل ۲۰</p>'
+ +'<div class="badge-center"><span class="teacher-badge"><span class="orn">✿</span>آموزگار: سمانه مرادنژاد<span class="orn">✿</span></span></div>'
+ +(prog?"":'<div class="warn-box"><span class="warn-ic">⚠️</span>هشدار مهم: فقط یک بار می‌توانی وارد بازی شوی؛ پس نام و نام خانوادگی‌ات را درست و کامل بنویس.</div>')
+ +'<div class="name-box"><label for="student-name">نام و نام خانوادگی دانش‌آموز:</label>'
+ +'<input id="student-name" type="text" autocomplete="off" placeholder="مثلاً: فاطمه محمدی" value="'+esc(state.name)+'" '+(prog?"disabled":"")+'></div>'
+ +(prog?"":'<label class="check-row"><input type="checkbox" id="warn-check" '+(warnChecked?"checked":"")+'>'
+   +'<span>فهمیدم؛ فقط یک بار می‌توانم وارد بازی شوم</span></label>')
+ +'<button class="big-btn" id="start-btn" data-act="start" '+((nameOk&&(prog||warnChecked))?"":"disabled")+'>'
+ +(prog?"▶️ ادامهٔ ارزشیابی":"🚀 شروع ارزشیابی")+'</button>'
+ +(prog?'<p class="teacher-line">🔒 تلاش تو شروع شده است؛ از همان‌جا ادامه بده.</p>':"")
+ +'</div>';
+ var inp=$("#student-name");
+ function refreshStartBtn(){
+   $("#start-btn").disabled=!(state.name.trim().length>0&&(prog||warnChecked));
+ }
+ inp.addEventListener("input",function(){
+   state.name=inp.value;save();refreshStartBtn();
+ });
+ var chk=$("#warn-check");
+ if(chk)chk.addEventListener("change",function(){
+   warnChecked=chk.checked;tapSound(660);refreshStartBtn();
+ });
+}
+/* ================= render: sections ================= */
+function sectionHead(sec,L){
+ return '<div class="section-head"><span class="section-badge" style="background:linear-gradient(90deg,'+L.c1+','+L.c2+')">'
+  +esc(sec.label)+'</span><span class="section-pts">'+fa(sec.points)+' امتیاز</span></div>'
+  +'<p class="section-prompt">'+esc(sec.prompt)+'</p>'
+  +(sec.hint?'<p class="section-hint">'+esc(sec.hint)+'</p>':"");
+}
+function renderOrder(qi,sec){
+ var a=state.answers.big[qi][sec.id],order=state.shuffles[qi+"_"+sec.id];
+ var cards=order.map(function(id){
+   var it=sec.items[id],pos=a.indexOf(id),picked=pos>=0;
+   var img=it.pose?poseSVG(it.pose,it.color,it.bg,it.cap.indexOf("رکعت دوم")>=0?"pose-cycle":""):taySVG(it.tay,it.bg);
+   return '<button class="order-card'+(picked?" picked":"")+'" data-act="order-tap" data-sec="'+sec.id+'" data-id="'+id+'" aria-pressed="'+picked+'">'
+    +(picked?'<span class="order-badge">'+fa(pos+1)+'</span>':"")+img
+    +(it.verse?'<div class="verse">«'+esc(it.verse)+'»</div>':"")
+    +'<div class="cap">'+esc(it.cap)+'</div><div class="desc">'+esc(it.desc)+'</div></button>';
+ }).join("");
+ var seq=a.length?a.map(function(id,i){return fa(i+1)+". "+esc(sec.items[id].cap)}).join(" ← "):"هنوز کارتی انتخاب نشده است.";
+ return '<div class="order-grid'+(sec.items.length===5?" five":"")+(qi===0?" eclipse-order":"")+'">'+cards+'</div>'
+  +'<div class="seq-line">ترتیب انتخاب تو: '+seq+'</div>'
+  +'<div class="tool-row"><button class="tool-btn" data-act="order-undo" data-sec="'+sec.id+'" '+(a.length?"":"disabled")+'>↩️ برگرداندن آخرین کارت</button>'
+  +'<button class="tool-btn" data-act="order-clear" data-sec="'+sec.id+'" '+(a.length?"":"disabled")+'>🧹 پاک‌کردن همه</button></div>';
+}
+var matchSel={}; /* qi_sec -> selected prompt index (not persisted) */
+function renderMatch(qi,sec){
+ var a=state.answers.big[qi][sec.id],rightOrder=state.shuffles[qi+"_"+sec.id];
+ var sel=matchSel[qi+"_"+sec.id];
+ var left=sec.pairs.map(function(p,i){
+   var paired=a[i]!==undefined;
+   return '<button class="match-item'+(paired?" paired":"")+(sel===i?" sel":"")+'" data-act="match-prompt" data-sec="'+sec.id+'" data-id="'+i+'" aria-pressed="'+(sel===i)+'">'
+    +'<span class="match-badge'+(paired?"":" empty")+'"'+(paired?' style="background:'+PAIR_COLORS[i]+'"':"")+'>'+fa(i+1)+'</span>'
+    +matchIcon(qi,i)+'<span>'+esc(p[0])+'</span></button>';
+ }).join("");
+ var right=rightOrder.map(function(ansIdx){
+   var promptIdx=null;
+   Object.keys(a).forEach(function(k){if(a[k]===ansIdx)promptIdx=Number(k)});
+   var paired=promptIdx!==null;
+   return '<button class="match-item'+(paired?" paired":"")+'" data-act="match-answer" data-sec="'+sec.id+'" data-id="'+ansIdx+'">'
+    +'<span class="match-badge'+(paired?"":" empty")+'"'+(paired?' style="background:'+PAIR_COLORS[promptIdx]+'"':"")+'>'+(paired?fa(promptIdx+1):"؟")+'</span>'
+    +'<span>'+esc(sec.pairs[ansIdx][1])+'</span></button>';
+ }).join("");
+ return '<div class="match-grid"><div class="match-col"><div class="match-col-title">موردها</div>'+left+'</div>'
+  +'<div class="match-col"><div class="match-col-title">پاسخ‌ها</div>'+right+'</div></div>'
+  +'<p class="section-hint" style="text-align:center;margin-top:11px">'
+  +(sel!==undefined&&sel!==null?"حالا روی پاسخ «"+esc(sec.pairs[sel][0])+"» در ستون چپ بزن."
+    :"وصل‌شده‌ها با شماره و رنگ یکسان مشخص می‌شوند.")+'</p>';
+}
+function renderScramble(qi,sec){
+ var a=state.answers.big[qi][sec.id],tiles=state.shuffles[qi+"_"+sec.id];
+ return sec.words.map(function(w,wi){
+   var built=a[wi],parts=w.sentence.split("___");
+   var blank='<span class="scr-blank">';
+   for(var i=0;i<w.word.length;i++){
+     blank+='<span class="bl'+(built[i]===undefined?" empty":"")+'">'
+       +(built[i]===undefined?"ـ":esc(tiles[wi][built[i]]))+'</span>';
+   }
+   blank+='</span>';
+   var tileBtns=tiles[wi].map(function(ch,ti){
+     var used=built.indexOf(ti)>=0;
+     return '<button class="scr-tile'+(used?" used":"")+(qi===0?" star-piece":qi===1?" brick-piece":"")+'" style="background-color:'+TILE_COLORS[ti%TILE_COLORS.length]+'" '
+      +'data-act="scr-tile" data-sec="'+sec.id+'" data-word="'+wi+'" data-id="'+ti+'" aria-label="حرف '+esc(ch)+'">'+esc(ch)+'</button>';
+   }).join("");
+   return '<div class="scr-block"><p class="scr-sentence">'+esc(parts[0])+blank+esc(parts[1]||"")+'</p>'
+    +'<div class="scr-tiles">'+tileBtns+'</div>'
+    +'<div class="scr-tools"><button class="tool-btn" data-act="scr-del" data-sec="'+sec.id+'" data-word="'+wi+'" '+(built.length?"":"disabled")+'>⌫ حذف آخرین حرف</button>'
+    +'<button class="tool-btn" data-act="scr-clear" data-sec="'+sec.id+'" data-word="'+wi+'" '+(built.length?"":"disabled")+'>🧹 پاک‌کردن کلمه</button></div></div>';
+ }).join("");
+}
+function renderMcq(qi,sec){
+ var a=state.answers.big[qi][sec.id],orders=state.shuffles[qi+"_"+sec.id];
+ return sec.subs.map(function(s,si){
+   var opts=orders[si].map(function(oi){
+     var sel=a[si]===oi;
+     return '<button class="opt-btn'+(sel?" sel":"")+'" data-act="mcq-opt" data-sec="'+sec.id+'" data-sub="'+si+'" data-id="'+oi+'" aria-pressed="'+sel+'">'
+      +'<span class="opt-dot">'+(sel?"✓":"")+'</span><span>'+esc(s.options[oi])+'</span></button>';
+   }).join("");
+   return '<div class="sub-q"><p class="sub-q-text">'+fa(si+1)+") "+esc(s.q)+'</p><div class="opt-list two">'+opts+'</div></div>';
+ }).join("");
+}
+function renderTf(qi,sec){
+ var a=state.answers.big[qi][sec.id];
+ return sec.items.map(function(it,i){
+   return '<div class="tf-row'+(qi===1?" tf-bubble":"")+'"><p class="tf-text">'+fa(i+1)+". "+esc(it.text)+'</p><div class="tf-btns">'
+    +'<button class="tf-btn'+(a[i]===true?" sel-yes":"")+'" data-act="tf-btn" data-sec="'+sec.id+'" data-id="'+i+'" data-val="1" aria-pressed="'+(a[i]===true)+'">درست</button>'
+    +'<button class="tf-btn'+(a[i]===false?" sel-no":"")+'" data-act="tf-btn" data-sec="'+sec.id+'" data-id="'+i+'" data-val="0" aria-pressed="'+(a[i]===false)+'">نادرست</button>'
+    +'</div></div>';
+ }).join("");
+}
+function renderPick(qi,sec){
+ var a=state.answers.big[qi][sec.id],order=state.shuffles[qi+"_"+sec.id];
+ var cards=order.map(function(id){
+   var it=sec.items[id],picked=a.indexOf(id)>=0;
+   return '<button class="pick-item'+(picked?" picked":"")+'" data-act="pick-item" data-sec="'+sec.id+'" data-id="'+id+'" aria-pressed="'+picked+'">'
+    +(picked?'<span class="pick-check">✓</span>':"")+itemSVG(it.icon)
+    +'<div class="pl">'+esc(it.label)+'</div></button>';
+ }).join("");
+ return '<div class="pick-grid">'+cards+'</div>'
+  +'<p class="pick-count">'+fa(a.length)+' از ۵ مورد انتخاب شده است.'
+  +(a.length===5?" برای تغییر، اول یک مورد را بردار.":"")+'</p>';
+}
+/* ---- wudu & tayammum games + flower game ---- */
+var LIT_COLORS=["#ef4444","#f97316","#facc15","#22c55e","#06b6d4","#8b5cf6","#ec4899"];
+function childSVG(lit,mode){
+ function isLit(p){return lit.indexOf(p)>=0}
+ function litFill(p,base){return isLit(p)?LIT_COLORS[lit.indexOf(p)%LIT_COLORS.length]:base}
+ var drops="",sparkles="";
+ if(mode==="wudu"){
+   drops='<g fill="#38bdf8">'+[[36,44],[184,40],[52,96],[170,100],[110,16]].map(function(p,i){
+     return '<path class="drop-fall" style="animation-delay:'+(i*0.28)+'s" d="M'+p[0]+' '+p[1]+' q7 12 0 18 q-7-6 0-18" opacity=".9"/>';
+   }).join("")+'</g>';
+ }else{
+   drops='<path d="M52 252 Q78 224 110 223 Q142 224 168 252Z" fill="#b45309"/>'
+    +'<path d="M70 244 Q92 230 110 230 Q130 230 150 244 Q110 236 70 244Z" fill="#f59e0b"/>'
+    +'<g fill="#92400e"><circle cx="88" cy="242" r="3.4"/><circle cx="116" cy="246" r="3.4"/><circle cx="136" cy="240" r="2.8"/></g>';
+ }
+ sparkles='<g fill="#fbbf24">'+[[28,150],[192,146],[110,8],[44,210],[178,212]].map(function(p){
+   return '<path class="sparkle" d="M'+p[0]+' '+(p[1]-9)+' l2.6 6.4 6.4 2.6-6.4 2.6-2.6 6.4-2.6-6.4-6.4-2.6 6.4-2.6z"/>';
+ }).join("")+'</g>';
+ return '<svg viewBox="0 0 220 262" role="img" aria-label="کودک در حال وضو و تیمم">'
+ +'<defs><linearGradient id="shirt'+mode+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0284c7"/></linearGradient>'
+ +'<linearGradient id="pants'+mode+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs>'
+ +'<circle cx="110" cy="128" r="104" fill="#fef9c3" opacity=".75"/>'
+ +drops+sparkles
+ /* legs + feet (viewer left = child right) */
+ +'<path d="M84 176 L80 232 L102 232 L106 184Z" fill="url(#pants'+mode+')"/>'
+ +'<path d="M136 176 L140 232 L118 232 L114 184Z" fill="url(#pants'+mode+')"/>'
+ +'<ellipse cx="88" cy="240" rx="19" ry="10" fill="'+litFill("footR","#ffd9b3")+'" stroke="#c47f42" stroke-width="2.4"/>'
+ +'<ellipse cx="132" cy="240" rx="19" ry="10" fill="'+litFill("footL","#ffd9b3")+'" stroke="#c47f42" stroke-width="2.4"/>'
+ /* arms + hands */
+ +'<path d="M74 112 Q44 128 38 156 L58 164 Q64 140 82 128Z" fill="url(#shirt'+mode+')"/>'
+ +'<path d="M146 112 Q176 128 182 156 L162 164 Q156 140 138 128Z" fill="url(#shirt'+mode+')"/>'
+ +'<circle class="hand-anim" cx="44" cy="164" r="15" fill="'+litFill("handR",isLit("hands")?LIT_COLORS[1]:"#ffd9b3")+'" stroke="#c47f42" stroke-width="2.4"/>'
+ +'<circle class="hand-anim" style="animation-delay:.35s" cx="176" cy="164" r="15" fill="'+litFill("handL",isLit("hands")?LIT_COLORS[1]:"#ffd9b3")+'" stroke="#c47f42" stroke-width="2.4"/>'
+ /* body + heart */
+ +'<path d="M72 104 Q110 92 148 104 L154 184 Q110 196 66 184Z" fill="url(#shirt'+mode+')"/>'
+ +'<path class="heart-pulse" d="M110 128 c-5-10-24-7-24 5 0 9 13 15 24 24 11-9 24-15 24-24 0-12-19-15-24-5z" fill="'+litFill("heart","#fda4af")+'" stroke="#be123c" stroke-width="2.4"/>'
+ /* head */
+ +'<circle cx="110" cy="58" r="38" fill="'+litFill("face","#ffd9b3")+'" stroke="#c47f42" stroke-width="2.6"/>'
+ +'<path d="M72 52 Q76 16 110 15 Q144 16 148 52 Q132 34 110 34 Q88 34 72 52Z" fill="'+litFill("head","#5b3a1e")+'"/>'
+ +'<circle cx="96" cy="60" r="3.6" fill="#33255c"/><circle cx="124" cy="60" r="3.6" fill="#33255c"/>'
+ +'<circle cx="84" cy="74" r="7" fill="#f9a8d4" opacity=".85"/><circle cx="136" cy="74" r="7" fill="#f9a8d4" opacity=".85"/>'
+ +'<path d="M99 78 Q110 87 121 78" stroke="#b45309" stroke-width="3" fill="none" stroke-linecap="round"/>'
+ +'</svg>';
+}
+function renderWtGame(qi,sec,game,title,emoji){
+ var a=state.answers.big[qi][sec.id][game];
+ var steps=sec[game],order=state.shuffles[qi+"_"+sec.id][game];
+ var lit=a.map(function(id){return steps[id].part});
+ var cards=order.map(function(id){
+   var it=steps[id],pos=a.indexOf(id),picked=pos>=0;
+   var icon=it.icon==="water"?itemSVG("water"):taySVG(it.icon,it.bg);
+   return '<button class="order-card wt-card'+(picked?" picked":"")+'" data-act="wt-tap" data-sec="'+sec.id+'" data-game="'+game+'" data-id="'+id+'" aria-pressed="'+picked+'">'
+    +(picked?'<span class="order-badge">'+fa(pos+1)+'</span>':"")+icon
+    +'<div class="cap">'+esc(it.cap)+'</div></button>';
+ }).join("");
+ var seq=a.length?a.map(function(id,i){return fa(i+1)+". "+esc(steps[id].cap)}).join(" ← "):"هنوز مرحله‌ای انتخاب نشده است.";
+ return '<div class="wt-block"><h3 class="wt-title">'+emoji+" "+esc(title)+'</h3>'
+  +'<div class="wt-figure">'+childSVG(lit,game)+'</div>'
+  +'<div class="order-grid wt-grid">'+cards+'</div>'
+  +'<div class="seq-line">ترتیب انتخاب تو: '+seq+'</div>'
+  +'<div class="tool-row"><button class="tool-btn" data-act="wt-undo" data-sec="'+sec.id+'" data-game="'+game+'" '+(a.length?"":"disabled")+'>↩️ برگرداندن آخرین مرحله</button>'
+  +'<button class="tool-btn" data-act="wt-clear" data-sec="'+sec.id+'" data-game="'+game+'" '+(a.length?"":"disabled")+'>🧹 پاک‌کردن همه</button></div></div>';
+}
+function renderWt(qi,sec){
+ return renderWtGame(qi,sec,"wudu","بازی وضو","💧")+renderWtGame(qi,sec,"tay","بازی تیمّم","🌍");
+}
+var flowerSel=null;
+function renderFlower(qi,sec){
+ var a=state.answers.big[qi][sec.id],order=state.shuffles[qi+"_"+sec.id];
+ var petalColors=[["#f472b6","#be185d"],["#fbbf24","#b45309"],["#a78bfa","#6d28d9"],["#38bdf8","#0369a1"],["#4ade80","#15803d"]];
+ var cx=200,cy=196;
+ var petalPos=[[50,19.5],[78,40],[67.3,72.8],[32.8,72.8],[22,40]];
+ var petals=sec.petals.map(function(label,i){
+   var ang=-90+i*72,rad=ang*Math.PI/180;
+   var px=cx+118*Math.cos(rad),py=cy+118*Math.sin(rad);
+   return '<g><ellipse cx="'+px+'" cy="'+py+'" rx="66" ry="82" fill="'+petalColors[i][0]+'" stroke="'+petalColors[i][1]+'" stroke-width="5" transform="rotate('+(ang+90)+' '+px+' '+py+')"/>'
+    +'<ellipse cx="'+px+'" cy="'+py+'" rx="48" ry="62" fill="#ffffff" opacity=".22" transform="rotate('+(ang+90)+' '+px+' '+py+')"/></g>';
+ }).join("");
+ var petalBtns=sec.petals.map(function(label,i){
+   var nameIdx=a[i],has=nameIdx!==undefined;
+   return '<button class="petal-btn" style="left:'+petalPos[i][0]+'%;top:'+petalPos[i][1]+'%" '
+    +'data-act="flower-petal" data-sec="'+sec.id+'" data-id="'+i+'" aria-label="گلبرگ '+esc(label)+'">'
+    +'<span class="rel">'+esc(label)+'</span>'
+    +(has?'<span class="nm">'+esc(sec.names[nameIdx])+'</span>':"")
+    +'</button>';
+ }).join("");
+ var chips=order.map(function(ni){
+   var placed=Object.keys(a).some(function(k){return a[k]===ni});
+   var sel=flowerSel===ni;
+   return '<button class="name-chip'+(sel?" sel":"")+(placed?" placed":"")+'" data-act="flower-chip" data-sec="'+sec.id+'" data-id="'+ni+'" aria-pressed="'+sel+'">'
+    +(placed?"✓ ":"")+esc(sec.names[ni])+'</button>';
+ }).join("");
+ return '<div class="flower-wrap"><svg viewBox="0 0 400 400" class="flower-svg" role="img" aria-label="گل خانوادهٔ امام رضا (ع)">'
+  +'<defs><radialGradient id="flowerCenter"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#d97706"/></radialGradient></defs>'
+  +'<path d="M200 400 Q196 330 200 286" stroke="#16a34a" stroke-width="13" fill="none" stroke-linecap="round"/>'
+  +'<path d="M198 356 Q150 330 128 356 Q158 384 198 368Z" fill="#22c55e"/>'
+  +'<path d="M202 368 Q250 342 272 368 Q242 396 202 380Z" fill="#16a34a"/>'
+  +'<g class="flower-sway">'+petals
+  +'<circle cx="'+cx+'" cy="'+cy+'" r="62" fill="url(#flowerCenter)" stroke="#b45309" stroke-width="5"/>'
+  +'<path d="M168 196 Q172 158 200 150 Q228 158 232 196Z" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>'
+  +'<rect x="197" y="132" width="6" height="20" fill="#92400e"/><circle cx="200" cy="128" r="6" fill="#fde68a"/>'
+  +'<text x="'+cx+'" y="'+(cy+34)+'" text-anchor="middle" font-size="21" font-weight="900" fill="#78350f">امام رضا (ع)</text>'
+  +'</g>'
+  +'<g fill="#fbbf24">'+[[36,60],[364,52],[52,300],[352,306],[200,24]].map(function(p){
+      return '<path class="sparkle" d="M'+p[0]+' '+(p[1]-10)+' l3 7.4 7.4 3-7.4 3-3 7.4-3-7.4-7.4-3 7.4-3z"/>';
+    }).join("")+'</g>'
+  +'</svg>'+petalBtns+'</div>'
+  +'<p class="section-hint" style="text-align:center">'
+  +(flowerSel!==null?"نام «"+esc(sec.names[flowerSel])+"» انتخاب شد؛ حالا روی گلبرگ درست آن بزن.":"نام‌ها را روی گلبرگ‌ها بگذار؛ نام گذاشته‌شده با ✓ مشخص می‌شود.")+'</p>'
+  +'<div class="name-chips">'+chips+'</div>';
+}
+/* ---- match icons (lessons 4 & 5) + sentence game ---- */
+function matchIcon(qi,i){
+ var icons={
+ 0:[
+  '<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="17" fill="#fbbf24"/><circle cx="24" cy="26" r="15" fill="#312e81"/><g stroke="#f59e0b" stroke-width="3.4" stroke-linecap="round"><line x1="30" y1="4" x2="30" y2="10"/><line x1="52" y1="14" x2="48" y2="19"/><line x1="56" y1="34" x2="50" y2="34"/><line x1="10" y1="12" x2="14" y2="18"/></g></svg>',
+  '<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="19" fill="#fef3c7"/><circle cx="38" cy="24" r="16" fill="#7f1d1d" opacity=".82"/><circle cx="14" cy="12" r="2.4" fill="#f59e0b"/><circle cx="50" cy="48" r="2.4" fill="#7c3aed"/></svg>',
+  '<svg viewBox="0 0 60 60"><path d="M6 44 L22 30 L30 40 L40 24 L54 44 L54 54 L6 54Z" fill="#a8a29e"/><path d="M30 8 L24 24 L34 24 L26 42" stroke="#dc2626" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>',
+  '<svg viewBox="0 0 60 60"><circle cx="30" cy="22" r="13" fill="#ffd9b3" stroke="#c47f42" stroke-width="2.4"/><path d="M17 20 Q30 4 43 20 Q30 12 17 20Z" fill="#5b3a1e"/><path d="M14 54 L20 36 Q30 31 40 36 L46 54Z" fill="#0d9488"/><path d="M48 10 l1.8 4.4 4.4 1.8-4.4 1.8L48 22.4l-1.8-4.4-4.4-1.8 4.4-1.8z" fill="#fbbf24"/></svg>',
+  '<svg viewBox="0 0 60 60"><ellipse cx="30" cy="24" rx="19" ry="13" fill="#bae6fd"/><ellipse cx="20" cy="30" rx="14" ry="10" fill="#e0f2fe"/><g stroke="#38bdf8" stroke-width="3.4" stroke-linecap="round"><line x1="18" y1="42" x2="15" y2="50"/><line x1="30" y1="44" x2="27" y2="52"/><line x1="42" y1="42" x2="39" y2="50"/></g></svg>'],
+ 1:[
+  '<svg viewBox="0 0 60 60"><rect x="8" y="34" width="44" height="12" rx="5" fill="#93c5fd"/><circle cx="18" cy="30" r="9" fill="#ffd9b3" stroke="#c47f42" stroke-width="2.2"/><path d="M26 30 L48 30 L52 40 L26 40Z" fill="#f9a8d4"/><path d="M44 12 h6 v6 h6 v6 h-6 v6 h-6 v-6 h-6 v-6 h6z" fill="#dc2626"/></svg>',
+  '<svg viewBox="0 0 60 60"><path d="M8 52 L22 52 L22 42 L34 42 L34 32 L46 32 L46 20 L54 20" stroke="#7c3aed" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="46" cy="12" r="7" fill="#fef3c7"/><circle cx="43" cy="10" r="6" fill="#312e81"/></svg>',
+  '<svg viewBox="0 0 60 60"><rect x="10" y="18" width="40" height="30" rx="6" fill="#334155"/><rect x="15" y="23" width="30" height="20" rx="3" fill="#38bdf8"/><path d="M22 18 L14 6 M38 18 L46 6" stroke="#64748b" stroke-width="3.4" stroke-linecap="round"/><path d="M52 26 q5 6 0 12" stroke="#dc2626" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg>',
+  '<svg viewBox="0 0 60 60"><path d="M30 50 C14 38 8 28 14 19 C19 12 28 14 30 21 C32 14 41 12 46 19 C52 28 46 38 30 50Z" fill="#ec4899"/><path d="M12 48 Q22 40 30 44 Q38 40 48 48 L44 55 Q30 49 16 55Z" fill="#f59e0b"/></svg>',
+  '<svg viewBox="0 0 60 60"><circle cx="26" cy="18" r="11" fill="#ffd9b3" stroke="#c47f42" stroke-width="2.2"/><path d="M15 16 Q26 4 37 16 Q26 10 15 16Z" fill="#e5e7eb"/><path d="M16 54 L20 30 Q26 26 32 30 L36 54Z" fill="#0d9488"/><path d="M42 28 Q50 28 48 38 L46 54" stroke="#92400e" stroke-width="4" fill="none" stroke-linecap="round"/></svg>']
+ };
+ if(!icons[qi]||!icons[qi][i])return "";
+ return '<span class="match-icon">'+icons[qi][i]+'</span>';
+}
+function renderSentence(qi,sec){
+ var a=state.answers.big[qi][sec.id],order=state.shuffles[qi+"_"+sec.id];
+ var colors=["#db2777","#f97316","#0d9488","#7c3aed"];
+ var pieces=order.map(function(id){
+   var pos=a.indexOf(id),picked=pos>=0;
+   return '<button class="sent-piece'+(picked?" picked":"")+'" style="background-color:'+colors[id]+'" '
+    +'data-act="order-tap" data-sec="'+sec.id+'" data-id="'+id+'" aria-pressed="'+picked+'">'
+    +(picked?'<span class="order-badge">'+fa(pos+1)+'</span>':"")
+    +'<span>'+esc(sec.pieces[id])+'</span></button>';
+ }).join("");
+ var preview=a.length?a.map(function(id){return esc(sec.pieces[id])}).join(" ")+" .":"جمله‌ات اینجا ساخته می‌شود…";
+ return '<div class="sent-bubble">💬 '+preview+'</div>'
+  +'<div class="sent-pieces">'+pieces+'</div>'
+  +'<div class="tool-row"><button class="tool-btn" data-act="order-undo" data-sec="'+sec.id+'" '+(a.length?"":"disabled")+'>↩️ برگرداندن آخرین تکه</button>'
+  +'<button class="tool-btn" data-act="order-clear" data-sec="'+sec.id+'" '+(a.length?"":"disabled")+'>🧹 پاک‌کردن همه</button></div>';
+}
+function renderSection(qi,sec,pg){
+ var L=LESSONS[BIG_QUESTIONS[qi].lesson],inner="";
+ var disp=sec;
+ if(pg&&(pg.label||pg.points!==undefined||pg.prompt)){
+   disp={};for(var k in sec)disp[k]=sec[k];
+   if(pg.label)disp.label=pg.label;
+   if(pg.points!==undefined)disp.points=pg.points;
+   if(pg.prompt)disp.prompt=pg.prompt;
+ }
+ if(pg&&pg.game){
+   inner=renderWtGame(qi,sec,pg.game,pg.game==="wudu"?"بازی وضو":"بازی تیمّم",pg.game==="wudu"?"💧":"🌍");
+ }
+ else if(sec.type==="order")inner=renderOrder(qi,sec);
+ else if(sec.type==="match")inner=renderMatch(qi,sec);
+ else if(sec.type==="scramble")inner=renderScramble(qi,sec);
+ else if(sec.type==="mcq")inner=renderMcq(qi,sec);
+ else if(sec.type==="tf")inner=renderTf(qi,sec);
+ else if(sec.type==="pick")inner=renderPick(qi,sec);
+ else if(sec.type==="wt")inner=renderWt(qi,sec);
+ else if(sec.type==="flower")inner=renderFlower(qi,sec);
+ else if(sec.type==="sentence")inner=renderSentence(qi,sec);
+ return '<section class="section sec-theme-'+qi+'">'+sectionHead(disp,L)+inner+'</section>';
+}
+
+/* ================= render: question ================= */
+function renderQuestion(){
+ var idx=Math.max(0,Math.min(PAGES.length-1,state.page||0));
+ state.page=idx;
+ var pg=PAGES[idx],qi=pg.qi,q=BIG_QUESTIONS[qi],L=LESSONS[q.lesson],sec=pageSection(pg);
+ state.current=qi;
+ /* namaz-e ayat ordering + wudu + tayammum pages use the compact layout */
+ document.body.classList.toggle("compact-page",idx===0||!!pg.game);
+ document.body.classList.toggle("compact-namaz",idx===0);
+ var complete=pageComplete(idx);
+ var isLast=idx===PAGES.length-1;
+ var pts=pg.points!==undefined?pg.points:sec.points;
+ var compact=idx===0||!!pg.game;
+ var ptsChip='<span class="pts-chip">این بخش: '+fa(pts)+' امتیاز</span>';
+ $("#app").innerHTML=
+  '<div class="topbar"><div class="topbar-row">'
+ +'<span class="q-chip">صفحهٔ '+fa(idx+1)+' از '+fa(PAGES.length)+'</span>'
+ +'<span class="lesson-tag" style="background:linear-gradient(90deg,'+L.c1+','+L.c2+')">درس '+fa(L.num)+': '+esc(L.title)+'</span>'
+ +(compact?"":ptsChip)
+ +'<button class="mute-btn" data-act="mute" aria-label="'+(muted?"روشن‌کردن صدا":"بی‌صدا کردن")+'">'+(muted?"🔇":"🔊")+'</button>'
+ +'</div><div class="badge-center tight"><span class="teacher-badge small"><span class="orn">✿</span>آموزگار: سمانه مرادنژاد<span class="orn">✿</span></span>'
+ +(compact?ptsChip:"")+'</div>'
+ +'<div class="progress-track"><div class="progress-fill" style="width:'+Math.round((idx+1)/PAGES.length*100)+'%"></div></div></div>'
+ +renderSection(qi,sec,pg)
+ +'<div class="bottom-nav">'
+ +(complete?'<p class="nav-msg done">✅ این بخش کامل شد؛ پاسخ تو ثبت شده است.</p>'
+           :'<p class="nav-msg">این بخش را کامل کن تا به صفحهٔ بعد بروی.</p>')
+ +'<div class="nav-row">'
+ +'<button class="nav-prev" data-act="prev">▶️ قبلی</button>'
+ +'<button class="nav-next" data-act="next" '+(complete?"":"disabled")+'>'
+ +(isLast?"🏁 ثبت نهایی و دیدن کارنامه":"ثبت و صفحهٔ بعد ◀️")+'</button>'
+ +'</div></div>'
+ +'<p class="footer-note">پاسخ‌ها خودکار ذخیره می‌شوند؛ اگر صفحه بسته شود، از همین‌جا ادامه می‌دهی.</p>';
+}
+var animObserver=null;
+function observeAnims(){
+ if(!("IntersectionObserver" in window))return;
+ if(animObserver)animObserver.disconnect();
+ animObserver=new IntersectionObserver(function(entries){
+   entries.forEach(function(en){
+     en.target.classList.toggle("anim-paused",!en.isIntersecting);
+   });
+ },{rootMargin:"80px"});
+ document.querySelectorAll(".order-card,.wt-figure,.flower-wrap,.banner").forEach(function(el){
+   animObserver.observe(el);
+ });
+}
+function render(keepScroll){
+ var y=window.scrollY;
+ if(state.finished||state.phase!=="big")document.body.classList.remove("compact-page","compact-namaz");
+ if(state.finished){if(viewingReport)renderReport();else renderLocked()}
+ else if(state.phase==="big")renderQuestion();
+ else if(state.phase==="review")renderReview();
+ else if(state.phase==="drive")showDrive();
+ else renderStart();
+ if(keepScroll)window.scrollTo(0,y);
+ observeAnims();
+}
+/* ================= render: report ================= */
+function renderReport(){
+ var total=totalScore(),lv=levelOf(total);
+ var stars="";
+ for(var i=0;i<5;i++)stars+='<span class="'+(i<lv.stars?"":"off")+'">⭐</span>';
+ var lessonRows=LESSONS.map(function(L,li){
+   var sc=Math.round(lessonScore(li)*10)/10;
+   var q1=driveScore(li),q2=Math.round(bigScore(li)*10)/10;
+   return '<div class="lesson-score"><div class="ls-top">'
+    +'<span class="ls-dot" style="background:linear-gradient(135deg,'+L.c1+','+L.c2+')"></span>'
+    +'<span class="ls-name">درس '+fa(L.num)+': '+esc(L.title)+'</span>'
+    +'<span class="ls-score">'+fmtScore(sc)+' از ۴</span></div>'
+    +'<div class="ls-bar"><div class="ls-fill" style="width:'+(sc/4*100)+'%;background:linear-gradient(90deg,'+L.c1+','+L.c2+')"></div></div>'
+    +'<p class="ls-sub">سؤال رانندگی: '+fmtScore(q1)+' از ۱ · سؤال بزرگ: '+fmtScore(q2)+' از ۳</p>'
+    +'<p class="ls-feedback">بازخورد: '+esc(lessonFeedback(sc))+'</p></div>';
+ }).join("");
+ $("#app").innerHTML=
+  '<div class="report-card"><div class="report-head"><h2>🏆 کارنامهٔ ارزشیابی هدیه‌های آسمان</h2>'
+ +'<p>هدیه‌های آسمان · درس ۴ تا ۸ · پایهٔ چهارم دبستان</p>'
+ +'<div class="badge-center tight"><span class="teacher-badge light"><span class="orn">✿</span>آموزگار: سمانه مرادنژاد<span class="orn">✿</span></span></div></div>'
+ +'<div class="report-body">'
+ +'<div class="report-meta">'
+ +'<div class="meta-box" style="background:#ede9fe">نام دانش‌آموز:<br><b>'+esc(state.name)+'</b></div>'
+ +'<div class="meta-box" style="background:#fce7f3">آموزگار:<br><b>سمانه مرادنژاد</b></div>'
+ +'<div class="meta-box" style="background:#fef3c7">مدرسه:<br><b>دبستان شهدای معلم</b></div>'
+ +'<div class="meta-box" style="background:#ccfbf1">تاریخ:<br><b>'+esc(shamsiDate(state.finishDate))+'</b></div>'
+ +'</div>'+lessonRows
+ +'<div class="total-box"><div class="stars">'+stars+'</div>'
+ +'<div class="total-num">'+fmtScore(total)+' <small>از ۲۰</small></div>'
+ +'<p class="level-text">سطح عملکرد: '+esc(lv.label)+'</p>'
+ +'<p class="encourage">'+esc(lv.msg)+'</p></div>'
+ +'<div class="overall-feedback"><b>بازخورد کلی آموزگار:</b><br>'+esc(overallFeedback())+'</div>'
+ +'<div class="sign-row"><div class="sign-box">امضای آموزگار: <span class="sign-line"></span></div>'
+ +'<div class="sign-box">مهر مدرسه: <span class="sign-line" style="min-width:110px"></span></div></div>'
+ +'</div></div>'
+ +'<div class="report-btns">'
+ +'<button class="big-btn save-btn" data-act="save-png">📸 ذخیرهٔ عکس کارنامه</button>'
+ +'<button class="ghost-btn" data-act="show-png">🖼️ نمایش عکس کارنامه برای ذخیره با نگه‌داشتن انگشت</button>'
+ +'<button class="ghost-btn" data-act="locked-back">🔒 بازگشت به صفحهٔ پایان ارزشیابی</button>'
+ +'</div>';
+}
+
+function renderLocked(){
+ var total=totalScore(),lv=levelOf(total);
+ $("#app").innerHTML=
+  '<div class="banner">'+bannerSVG(4)+'</div>'
+ +'<div class="card" style="text-align:center"><div style="font-size:58px;line-height:1.3">🔒</div>'
+ +'<h1>این ارزشیابی قبلاً انجام شده است</h1>'
+ +'<div class="badge-center"><span class="teacher-badge"><span class="orn">✿</span>آموزگار: سمانه مرادنژاد<span class="orn">✿</span></span></div>'
+ +'<div class="report-meta" style="margin-top:18px;text-align:right">'
+ +'<div class="meta-box" style="background:#ede9fe">نام دانش‌آموز:<br><b>'+esc(state.name)+'</b></div>'
+ +'<div class="meta-box" style="background:#fef3c7">امتیاز کل:<br><b>'+fmtScore(total)+' از ۲۰ · '+esc(lv.label)+'</b></div>'
+ +'<div class="meta-box" style="background:#ccfbf1">تاریخ انجام:<br><b>'+esc(shamsiDate(state.finishDate))+'</b></div>'
+ +'<div class="meta-box" style="background:#fce7f3">مدرسه:<br><b>دبستان شهدای معلم · پایهٔ چهارم</b></div>'
+ +'</div>'
+ +'<button class="big-btn" data-act="locked-view">🏆 مشاهدهٔ کارنامه</button>'
+ +'<button class="big-btn save-btn" data-act="save-png">📸 ذخیرهٔ عکس کارنامه</button>'
+ +'<button class="ghost-btn" data-act="show-png">🖼️ نمایش عکس کارنامه برای ذخیره با نگه‌داشتن انگشت</button>'
+ +'</div>';
+}
+/* ================= modal ================= */
+function renderModal(){
+ var root=$("#modal-root");
+ if(!modal){root.innerHTML="";return}
+ var inner="";
+ if(modal==="finish"){
+   inner='<div class="m-ic">🏁</div><h3>همهٔ پاسخ‌ها ثبت شود؟</h3>'
+    +'<p>به هر ۱۰ سؤال پاسخ داده‌ای. بعد از دیدن کارنامه، دیگر نمی‌توانی پاسخ‌ها را تغییر بدهی.</p>'
+    +'<div class="modal-btns"><button class="m-yes" data-act="finish-yes">بله، کارنامه را ببین 🏆</button>'
+    +'<button class="m-no" data-act="modal-close">برگردم و پاسخ‌ها را بررسی کنم</button></div>';
+ }else if(modal==="confirm-name"){
+   inner='<div class="m-ic">✏️</div><h3>نام تو این است:</h3>'
+    +'<div class="confirm-name-big">'+esc(state.name.trim())+'</div>'
+    +'<p>درست نوشته‌ای؟ بعد از شروع، نام و تلاش تو قفل می‌شود و فقط یک بار می‌توانی وارد بازی شوی.</p>'
+    +'<div class="modal-btns"><button class="m-yes" data-act="confirm-start">درست است، شروع کن ✨</button>'
+    +'<button class="m-no" data-act="modal-close">اصلاح نام</button></div>';
+ }else if(modal==="pin"){
+   inner='<div class="m-ic">🔐</div><h3>رمز آموزگار</h3>'
+    +'<p>رمز را وارد کن.</p>'
+    +'<input id="pin-input" type="password" inputmode="numeric" autocomplete="off" '
+    +'style="width:100%;font-family:inherit;font-size:22px;font-weight:800;text-align:center;padding:13px;border-radius:15px;border:3px solid #c4b5fd;margin-top:10px;min-height:56px">'
+    +'<div class="modal-btns"><button class="m-yes" data-act="pin-confirm">تأیید</button>'
+    +'<button class="m-no" data-act="modal-close">انصراف</button></div>';
+ }else if(modal==="png"){
+   inner='<div class="m-ic">🖼️</div><h3>عکس کارنامه</h3>'
+    +'<p>برای ذخیره در گوشی، انگشتت را روی عکس نگه دار و «ذخیرهٔ عکس» را بزن؛ یا دکمهٔ زیر را بزن.</p>'
+    +(reportPNG?'<img src="'+reportPNG.url+'" alt="عکس کارنامهٔ '+esc(state.name)+'">':"<p>در حال ساخت عکس…</p>")
+    +'<div class="modal-btns"><button class="m-yes" data-act="download-png">⬇️ دانلود عکس کارنامه</button>'
+    +'<button class="m-no" data-act="modal-close">بستن</button></div>';
+ }
+ root.innerHTML='<div class="modal-back" data-act="modal-back"><div class="modal" role="dialog" aria-modal="true">'+inner+'</div></div>';
+}
+function openModal(m){modal=m;renderModal()}
+function closeModal(){modal=null;renderModal()}
+/* ================= confetti (report only) ================= */
+function launchConfetti(force){
+ if(!force){if(confettiDone)return;confettiDone=true}
+ var cv=$("#confetti");cv.hidden=false;
+ cv.width=window.innerWidth;cv.height=window.innerHeight;
+ var ctx=cv.getContext("2d"),colors=["#7c3aed","#ec4899","#f59e0b","#22c55e","#0284c7","#f97316"];
+ var parts=[];
+ for(var i=0;i<160;i++)parts.push({x:Math.random()*cv.width,y:-30-Math.random()*cv.height*.5,
+   w:7+Math.random()*8,h:10+Math.random()*10,vy:2.4+Math.random()*3.4,vx:-1.6+Math.random()*3.2,
+   rot:Math.random()*Math.PI,vr:-.12+Math.random()*.24,c:colors[i%colors.length]});
+ var start=performance.now();
+ function frame(t){
+   ctx.clearRect(0,0,cv.width,cv.height);
+   parts.forEach(function(p){
+     p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;
+     ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot);ctx.fillStyle=p.c;
+     ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h);ctx.restore();
+   });
+   if(t-start<3400)requestAnimationFrame(frame);
+   else{ctx.clearRect(0,0,cv.width,cv.height);cv.hidden=true}
+ }
+ requestAnimationFrame(frame);
+}
+/* ================= report PNG on canvas ================= */
+function rr(ctx,x,y,w,h,r){
+ ctx.beginPath();
+ ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);
+ ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();
+}
+function wrapCanvasText(ctx,text,maxWidth){
+ var words=text.split(" "),lines=[],line="";
+ words.forEach(function(w){
+   var test=line?line+" "+w:w;
+   if(ctx.measureText(test).width>maxWidth&&line){lines.push(line);line=w}
+   else line=test;
+ });
+ if(line)lines.push(line);
+ return lines;
+}
+function drawReportCanvas(){
+ var W=1654,H=2339,cv=document.createElement("canvas");
+ cv.width=W;cv.height=H;
+ var ctx=cv.getContext("2d");
+ var NF="'Noto Nastaliq Urdu','Vazirmatn',serif";
+ var bg=ctx.createLinearGradient(0,0,W,H);
+ bg.addColorStop(0,"#7c3aed");bg.addColorStop(.45,"#db2777");bg.addColorStop(.78,"#f97316");bg.addColorStop(1,"#0d9488");
+ ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ var deco=["#ffffff","#fde68a","#f9a8d4","#5eead4"];
+ for(var i=0;i<90;i++){
+   ctx.globalAlpha=.14+(i%5)*.07;ctx.fillStyle=deco[i%4];
+   ctx.beginPath();ctx.arc((i*173)%W,(i*311)%H,5+(i%4)*5,0,Math.PI*2);ctx.fill();
+ }
+ ctx.globalAlpha=1;
+ ctx.shadowColor="rgba(40,8,80,.4)";ctx.shadowBlur=40;ctx.shadowOffsetY=16;
+ ctx.fillStyle="#ffffff";rr(ctx,52,52,W-104,H-104,54);ctx.fill();
+ ctx.shadowColor="transparent";ctx.shadowBlur=0;ctx.shadowOffsetY=0;
+ /* ornamental double frame */
+ ctx.strokeStyle="#c4b5fd";ctx.lineWidth=5;rr(ctx,76,76,W-152,H-152,42);ctx.stroke();
+ ctx.strokeStyle="#f59e0b";ctx.lineWidth=3;rr(ctx,92,92,W-184,H-184,36);ctx.stroke();
+ /* header */
+ var head=ctx.createLinearGradient(92,92,W-92,400);
+ head.addColorStop(0,"#7c3aed");head.addColorStop(.5,"#db2777");head.addColorStop(1,"#f97316");
+ ctx.save();rr(ctx,92,92,W-184,H-184,36);ctx.clip();
+ ctx.fillStyle=head;ctx.fillRect(92,92,W-184,308);ctx.restore();
+ ctx.direction="rtl";ctx.textAlign="center";ctx.fillStyle="#ffffff";
+ ctx.font="700 88px "+NF;
+ ctx.fillText("کارنامهٔ ارزشیابی هدیه‌های آسمان",W/2,232);
+ ctx.font="600 46px "+NF;
+ ctx.fillText("درس‌های ۴ تا ۸ · پایهٔ چهارم دبستان",W/2,322);
+ var badgeGrad=ctx.createLinearGradient(W/2-360,0,W/2+360,0);
+ badgeGrad.addColorStop(0,"#6d28d9");badgeGrad.addColorStop(.55,"#db2777");badgeGrad.addColorStop(1,"#f59e0b");
+ ctx.fillStyle=badgeGrad;rr(ctx,W/2-362,338,724,62,31);ctx.fill();
+ ctx.strokeStyle="#fde68a";ctx.lineWidth=4;rr(ctx,W/2-362,338,724,62,31);ctx.stroke();
+ ctx.fillStyle="#ffffff";ctx.font="700 40px "+NF;
+ ctx.fillText("✿ آموزگار: سمانه مرادنژاد ✿",W/2,386);
+ /* meta */
+ var meta=[["نام و نام خانوادگی دانش‌آموز",state.name,"#ede9fe"],["آموزگار","سمانه مرادنژاد","#fce7f3"],
+           ["مدرسه","دبستان شهدای معلم","#fef3c7"],["تاریخ",shamsiDate(state.finishDate),"#ccfbf1"]];
+ meta.forEach(function(m,i){
+   var col=i%2,row=Math.floor(i/2);
+   var x=col===0?W/2+16:132,y=424+row*126,w=W/2-148;
+   ctx.fillStyle=m[2];rr(ctx,x,y,w,112,26);ctx.fill();
+   ctx.textAlign="right";ctx.fillStyle="#5d4b8a";
+   ctx.font="600 32px "+NF;
+   ctx.fillText(m[0]+":",x+w-30,y+46);
+   ctx.fillStyle="#33255c";ctx.font="700 42px "+NF;
+   if(ctx.measureText(m[1]).width>w-60)ctx.font="700 34px "+NF;
+   ctx.fillText(m[1],x+w-30,y+96);
+ });
+ /* lesson rows */
+ var y=696;
+ LESSONS.forEach(function(L,li){
+   var sc=Math.round(lessonScore(li)*10)/10;
+   var q1=driveScore(li),q2=Math.round(bigScore(li)*10)/10;
+   ctx.fillStyle="#faf9ff";rr(ctx,132,y,W-264,164,26);ctx.fill();
+   ctx.strokeStyle="#ede9fe";ctx.lineWidth=3;rr(ctx,132,y,W-264,164,26);ctx.stroke();
+   var grad=ctx.createLinearGradient(132,0,W-132,0);
+   grad.addColorStop(0,L.c2);grad.addColorStop(1,L.c1);
+   ctx.fillStyle=grad;rr(ctx,W-196,y+22,34,34,10);ctx.fill();
+   ctx.textAlign="right";ctx.fillStyle="#33255c";
+   ctx.font="700 44px "+NF;
+   ctx.fillText("درس "+fa(L.num)+": "+L.title,W-216,y+54);
+   ctx.textAlign="left";ctx.font="700 50px "+NF;
+   ctx.fillText(fmtScore(sc)+" از ۴",168,y+58);
+   ctx.fillStyle="#ede9fe";rr(ctx,168,y+70,W-336,18,9);ctx.fill();
+   if(sc>0){ctx.fillStyle=grad;var bw=(W-336)*sc/4;rr(ctx,W-168-bw,y+70,bw,18,9);ctx.fill()}
+   ctx.textAlign="right";ctx.fillStyle="#5d4b8a";
+   ctx.font="600 32px "+NF;
+   ctx.fillText("سؤال رانندگی: "+fmtScore(q1)+" از ۱ · سؤال بزرگ: "+fmtScore(q2)+" از ۳",W-168,y+118);
+   ctx.fillStyle="#6d28d9";ctx.font="600 34px "+NF;
+   ctx.fillText("بازخورد: "+lessonFeedback(sc),W-168,y+152);
+   y+=176;
+ });
+ /* total */
+ var total=totalScore(),lv=levelOf(total);
+ var tg=ctx.createLinearGradient(132,y,W-132,y+250);
+ tg.addColorStop(0,"#312e81");tg.addColorStop(.5,"#7c3aed");tg.addColorStop(1,"#db2777");
+ ctx.fillStyle=tg;rr(ctx,132,y+4,W-264,232,34);ctx.fill();
+ ctx.textAlign="center";ctx.fillStyle="#fde68a";
+ ctx.font="700 58px "+NF;
+ var stars="";for(var s=0;s<5;s++)stars+=(s<lv.stars?"★":"☆")+" ";
+ ctx.fillText(stars.trim(),W/2,y+72);
+ ctx.fillStyle="#ffffff";ctx.font="700 96px "+NF;
+ ctx.fillText(fmtScore(total)+" از ۲۰",W/2,y+172);
+ ctx.font="700 42px "+NF;
+ ctx.fillText("سطح عملکرد: "+lv.label,W/2,y+228);
+ y+=264;
+ /* overall feedback */
+ ctx.fillStyle="#fffbeb";rr(ctx,132,y,W-264,300,28);ctx.fill();
+ ctx.strokeStyle="#fde68a";ctx.lineWidth=4;rr(ctx,132,y,W-264,300,28);ctx.stroke();
+ ctx.textAlign="right";ctx.fillStyle="#92400e";
+ ctx.font="700 38px "+NF;
+ ctx.fillText("بازخورد کلی آموزگار:",W-172,y+58);
+ ctx.fillStyle="#4c1d95";ctx.font="600 34px "+NF;
+ var lines=wrapCanvasText(ctx,overallFeedback(),W-344);
+ lines.slice(0,4).forEach(function(line,i){
+   ctx.fillText(line,W-172,y+118+i*56);
+ });
+ y+=332;
+ /* signature */
+ ctx.textAlign="right";ctx.fillStyle="#33255c";
+ ctx.font="700 38px "+NF;
+ ctx.fillText("امضای آموزگار:",W-168,y+40);
+ ctx.strokeStyle="#a78bca";ctx.lineWidth=3;ctx.setLineDash([3,10]);
+ ctx.beginPath();ctx.moveTo(W-470,y+48);ctx.lineTo(W-820,y+48);ctx.stroke();
+ ctx.fillText("مهر مدرسه:",470,y+40);
+ ctx.beginPath();ctx.moveTo(430,y+48);ctx.lineTo(168,y+48);ctx.stroke();
+ ctx.setLineDash([]);
+ return cv;
+}
+function generatePNG(){
+ return new Promise(function(resolve){
+   var done=function(){
+     var cv=drawReportCanvas();
+     cv.toBlob(function(blob){
+       if(reportPNG&&reportPNG.url)URL.revokeObjectURL(reportPNG.url);
+       reportPNG={blob:blob,url:blob?URL.createObjectURL(blob):cv.toDataURL("image/png")};
+       resolve(reportPNG);
+     },"image/png");
+   };
+   if(document.fonts&&document.fonts.load){
+     Promise.all([document.fonts.load('700 40px "Noto Nastaliq Urdu"'),
+                  document.fonts.load('600 40px "Noto Nastaliq Urdu"'),
+                  document.fonts.ready]).then(done).catch(done);
+   }else done();
+ });
+}
+function downloadPNG(){
+ if(!reportPNG)return;
+ var a=document.createElement("a");
+ a.href=reportPNG.url;
+ a.download="کارنامه-"+(state.name.trim()||"دانش‌آموز")+".png";
+ document.body.appendChild(a);a.click();a.remove();
+}
+
+/* ================= Part A: driving game ================= */
+var D=null;
+function starSVG(){
+ return '<svg viewBox="0 0 100 100"><defs><linearGradient id="starg" x1="0" y1="0" x2="0" y2="1">'
+ +'<stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>'
+ +'<path d="M50 4 L62 36 L96 38 L69 59 L78 93 L50 73 L22 93 L31 59 L4 38 L38 36 Z" fill="url(#starg)" stroke="#b45309" stroke-width="4" stroke-linejoin="round"/>'
+ +'<circle cx="42" cy="48" r="4" fill="#92400e"/><circle cx="58" cy="48" r="4" fill="#92400e"/>'
+ +'<path d="M42 60 Q50 67 58 60" stroke="#92400e" stroke-width="4" fill="none" stroke-linecap="round"/></svg>';
+}
+function carSVG(){
+ return '<svg viewBox="0 0 220 165" role="img" aria-label="ماشین رنگی">'
+ +'<defs><linearGradient id="carbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset=".55" stop-color="#e11d48"/><stop offset="1" stop-color="#9f1239"/></linearGradient>'
+ +'<linearGradient id="carwin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bae6fd"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs>'
+ +'<ellipse cx="110" cy="152" rx="92" ry="11" fill="#1e1b4b" opacity=".28"/>'
+ +'<rect x="18" y="112" width="30" height="42" rx="13" fill="#1f2937"/><rect x="172" y="112" width="30" height="42" rx="13" fill="#1f2937"/>'
+ +'<circle cx="33" cy="140" r="9" fill="#9ca3af"/><circle cx="187" cy="140" r="9" fill="#9ca3af"/>'
+ +'<path d="M28 128 Q24 84 52 74 L66 44 Q72 30 92 28 L128 28 Q148 30 154 44 L168 74 Q196 84 192 128 Q191 142 176 142 L44 142 Q29 142 28 128Z" fill="url(#carbody)"/>'
+ +'<path d="M62 72 L74 46 Q78 37 92 36 L128 36 Q142 37 146 46 L158 72 Q110 82 62 72Z" fill="url(#carwin)" stroke="#7dd3fc" stroke-width="3"/>'
+ +'<path d="M84 42 L98 42 L88 68 L76 66Z" fill="#ffffff" opacity=".55"/>'
+ +'<rect x="52" y="18" width="116" height="13" rx="6.5" fill="#7c3aed"/>'
+ +'<rect x="66" y="28" width="12" height="14" fill="#5b21b6"/><rect x="142" y="28" width="12" height="14" fill="#5b21b6"/>'
+ +'<path d="M110 2 l3.5 7.5 8.2 1-6 5.7 1.6 8.1-7.3-4-7.3 4 1.6-8.1-6-5.7 8.2-1z" fill="#fbbf24" stroke="#b45309" stroke-width="1.6"/>'
+ +'<rect x="36" y="94" width="42" height="17" rx="8" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>'
+ +'<rect x="142" y="94" width="42" height="17" rx="8" fill="#fde68a" stroke="#f59e0b" stroke-width="3"/>'
+ +'<rect x="82" y="104" width="56" height="27" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="3"/>'
+ +'<path d="M110 109 l3 6.4 7 .8-5.2 4.8 1.4 6.9-6.2-3.5-6.2 3.5 1.4-6.9-5.2-4.8 7-.8z" fill="#f59e0b"/>'
+ +'<path d="M44 84 Q110 94 176 84" stroke="#ffffff" stroke-width="5" fill="none" opacity=".5" stroke-linecap="round"/>'
+ +'<circle cx="58" cy="146" r="6" fill="#6b7280"/><circle cx="162" cy="146" r="6" fill="#6b7280"/></svg>';
+}
+function driveSceneSVG(){
+ var buildings=[[8,150,74,150,"#fda4af"],[88,120,66,180,"#93c5fd"],[640,132,70,168,"#6ee7b7"],[716,158,76,142,"#fde68a"],[160,176,58,124,"#c4b5fd"],[586,182,52,118,"#f9a8d4"]];
+ var bhtml=buildings.map(function(b){
+   var wins="";
+   for(var r=0;r<4;r++)for(var c=0;c<2;c++)
+     wins+='<rect x="'+(b[0]+12+c*30)+'" y="'+(b[1]+16+r*32)+'" width="17" height="20" rx="3" fill="#fef9c3" opacity=".92"/>';
+   return '<rect x="'+b[0]+'" y="'+b[1]+'" width="'+b[2]+'" height="'+b[3]+'" rx="7" fill="'+b[4]+'"/>'+wins;
+ }).join("");
+ var trees=[[238,268],[566,262],[128,288],[676,290]].map(function(p){
+   return '<rect x="'+(p[0]-5)+'" y="'+p[1]+'" width="10" height="34" fill="#92400e"/>'
+   +'<circle cx="'+p[0]+'" cy="'+(p[1]-16)+'" r="27" fill="#16a34a"/><circle cx="'+(p[0]-19)+'" cy="'+(p[1]-2)+'" r="18" fill="#22c55e"/><circle cx="'+(p[0]+19)+'" cy="'+(p[1]-2)+'" r="18" fill="#15803d"/>';
+ }).join("");
+ return '<svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="شهر و کوهستان و جاده">'
+ +'<defs><linearGradient id="dsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".62" stop-color="#bae6fd"/><stop offset="1" stop-color="#fef9c3"/></linearGradient>'
+ +'<linearGradient id="droad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64748b"/><stop offset="1" stop-color="#334155"/></linearGradient>'
+ +'<linearGradient id="dgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#b45309"/></linearGradient></defs>'
+ +'<rect width="800" height="520" fill="url(#dsky)"/>'
+ +'<circle cx="706" cy="66" r="38" fill="#fde047"/><circle cx="706" cy="66" r="55" fill="#fde047" opacity=".3"/>'
+ +'<g class="cloud-drift" fill="#ffffff" opacity=".96"><ellipse cx="150" cy="62" rx="66" ry="20"/><ellipse cx="196" cy="50" rx="44" ry="17"/>'
+ +'<ellipse cx="470" cy="44" rx="54" ry="16"/><ellipse cx="506" cy="35" rx="36" ry="13"/></g>'
+ +'<path d="M-10 302 L150 128 L300 302Z" fill="#7c8db0"/><path d="M112 168 L150 128 L190 170 L166 158 L150 174 L132 156Z" fill="#ffffff"/>'
+ +'<path d="M500 302 L650 142 L810 302Z" fill="#64748b"/><path d="M616 178 L650 142 L686 180 L664 168 L650 182 L634 166Z" fill="#ffffff"/>'
+ +bhtml
+ +'<g><rect x="330" y="238" width="140" height="64" fill="#0f766e"/>'
+ +'<path d="M338 240 Q346 182 400 168 Q454 182 462 240Z" fill="url(#dgold)"/>'
+ +'<rect x="397" y="146" width="6" height="26" fill="#92400e"/><circle cx="400" cy="142" r="7" fill="#fde68a"/>'
+ +'<rect x="302" y="196" width="20" height="106" fill="#0f766e"/><path d="M298 198 Q312 164 326 198Z" fill="url(#dgold)"/>'
+ +'<rect x="478" y="196" width="20" height="106" fill="#0f766e"/><path d="M474 198 Q488 164 502 198Z" fill="url(#dgold)"/>'
+ +'<g fill="#fef3c7"><path d="M352 302 L352 272 Q364 260 376 272 L376 302Z"/><path d="M388 302 L388 266 Q400 252 412 266 L412 302Z"/><path d="M424 302 L424 272 Q436 260 448 272 L448 302Z"/></g></g>'
+ +trees
+ +'<path d="M0 520 L0 300 L800 300 L800 520Z" fill="#4ade80"/>'
+ +'<path d="M0 520 L0 430 Q400 396 800 430 L800 520Z" fill="#22c55e"/>'
+ +'<polygon points="332,300 468,300 800,520 0,520" fill="url(#droad)"/>'
+ +'<path d="M332 300 L0 520" stroke="#fde68a" stroke-width="7"/><path d="M468 300 L800 520" stroke="#fde68a" stroke-width="7"/>'
+ +'<path class="lane-line" d="M400 302 L400 520" stroke="#ffffff" stroke-width="9" stroke-dasharray="28 30" stroke-linecap="round"/>'
+ +'<path class="lane-line" d="M368 302 L196 520" stroke="#ffffff" stroke-width="6" stroke-dasharray="24 34" stroke-linecap="round" opacity=".75"/>'
+ +'<path class="lane-line" d="M432 302 L604 520" stroke="#ffffff" stroke-width="6" stroke-dasharray="24 34" stroke-linecap="round" opacity=".75"/>'
+ +'</svg>';
+}
+function cleanupDrive(){
+ if(!D)return;
+ if(D.raf)cancelAnimationFrame(D.raf);
+ if(D.timer)clearTimeout(D.timer);
+ D=null;
+}
+function showDrive(){
+ cleanupDrive();
+ var idx=state.answers.drive.indexOf(null);
+ if(idx<0){state.phase="review";save();renderReview();window.scrollTo(0,0);return}
+ state.driveIndex=idx;state.phase="drive";save();
+ var L=LESSONS[DRIVE_QUESTIONS[idx].lesson];
+ $("#app").innerHTML=
+  '<div class="drive-hud"><div class="drive-title">🏎️ بازی رانندگی و سؤال‌ها</div>'
+ +'<p class="drive-sub">رانندگی کن و ستاره جمع کن؛ هر ۱۰ ثانیه ماشین می‌ایستد و یک سؤال می‌آید.</p>'
+ +'<div class="badge-center tight"><span class="teacher-badge small"><span class="orn">✿</span>آموزگار: سمانه مرادنژاد<span class="orn">✿</span></span></div>'
+ +'<div class="drive-hud-row">'
+ +'<span class="q-chip" id="drive-qchip">سؤال رانندگی '+fa(idx+1)+' از ۵</span>'
+ +'<span class="lesson-tag" id="drive-lesson" style="background:linear-gradient(90deg,'+L.c1+','+L.c2+')">درس '+fa(L.num)+': '+esc(L.title)+'</span>'
+ +'<span class="pts-chip">این سؤال: ۱ امتیاز</span>'
+ +'<button class="mute-btn" data-act="drive-mute" aria-label="صدا">'+(muted?"🔇":"🔊")+'</button>'
+ +'<span class="ring-wrap"><svg width="64" height="64" viewBox="0 0 64 64">'
+ +'<circle cx="32" cy="32" r="27" fill="#f5f3ff" stroke="#ede9fe" stroke-width="7"/>'
+ +'<circle id="drive-ring" cx="32" cy="32" r="27" fill="none" stroke="#db2777" stroke-width="7" stroke-linecap="round" stroke-dasharray="169.6" stroke-dashoffset="0"/></svg>'
+ +'<span class="ring-num" id="drive-count">۱۰</span></span>'
+ +'</div>'
+ +'<span class="star-counter">⭐ ستاره‌ها: <span id="drive-stars">'+fa(state.stars||0)+'</span></span>'
+ +'<div class="drive-progress"><div class="drive-progress-fill" id="drive-progress"></div></div>'
+ +'</div>'
+ +'<div class="drive-scene" id="drive-scene">'+driveSceneSVG()
+ +'<div class="drive-car" id="drive-car" style="left:50%">'+carSVG()+'</div>'
+ +'<div id="drive-popup"></div></div>'
+ +'<div class="steer-row">'
+ +'<button class="steer-btn" id="steer-left" aria-label="فرمان به چپ">◀</button>'
+ +'<p class="steer-hint">دکمه‌های فرمان را نگه دار<br>یا انگشتت را روی جاده بکش</p>'
+ +'<button class="steer-btn" id="steer-right" aria-label="فرمان به راست">▶</button>'
+ +'</div>'
+ +'<p class="footer-note">پاسخ‌ها خودکار ذخیره می‌شوند؛ اگر صفحه بسته شود، از همین‌جا ادامه می‌دهی.</p>';
+ D={raf:0,timer:0,last:performance.now(),elapsed:0,carX:50,targetX:50,steer:0,
+    stars:[],spawnT:400,mode:"drive",selected:null,noteIdx:0,
+    scene:$("#drive-scene"),car:$("#drive-car"),popup:$("#drive-popup")};
+ bindDriveControls();
+ updateDriveHUD();
+ D.raf=requestAnimationFrame(driveLoop);
+ window.scrollTo(0,0);
+}
+function updateDriveHUD(){
+ if(!D)return;
+ var idx=state.driveIndex,L=LESSONS[DRIVE_QUESTIONS[Math.min(idx,4)].lesson];
+ var chip=$("#drive-qchip"),tag=$("#drive-lesson");
+ if(chip)chip.textContent="سؤال رانندگی "+fa(Math.min(idx+1,5))+" از ۵";
+ if(tag){tag.textContent="درس "+fa(L.num)+": "+L.title;
+   tag.style.background="linear-gradient(90deg,"+L.c1+","+L.c2+")"}
+ var st=$("#drive-stars");if(st)st.textContent=fa(state.stars||0);
+}
+function bindDriveControls(){
+ var scene=D.scene;
+ function setTargetFromEvent(ev){
+   var r=scene.getBoundingClientRect();
+   var x=(ev.clientX-r.left)/r.width*100;
+   D.targetX=Math.max(13,Math.min(87,x));
+ }
+ scene.addEventListener("pointerdown",function(ev){
+   if(D&&D.mode==="drive"){setTargetFromEvent(ev);tapSound(600)}
+ });
+ scene.addEventListener("pointermove",function(ev){
+   if(D&&D.mode==="drive"&&(ev.buttons>0||ev.pointerType==="touch"))setTargetFromEvent(ev);
+ });
+ [["#steer-left",-1],["#steer-right",1]].forEach(function(pair){
+   var btn=$(pair[0]),dir=pair[1];
+   btn.addEventListener("pointerdown",function(ev){
+     ev.preventDefault();if(!D||D.mode!=="drive")return;
+     D.steer=dir;
+     D.targetX=Math.max(13,Math.min(87,D.targetX+dir*13));
+     tapSound(620);
+   });
+   ["pointerup","pointerleave","pointercancel"].forEach(function(t){
+     btn.addEventListener(t,function(){if(D&&D.steer===dir)D.steer=0});
+   });
+ });
+ D.popup.addEventListener("click",function(ev){
+   var opt=ev.target.closest("[data-drive-opt]");
+   if(opt&&D&&D.mode==="question"){
+     D.selected=Number(opt.getAttribute("data-drive-opt"));
+     tapSound(680);
+     D.popup.querySelectorAll("[data-drive-opt]").forEach(function(b){
+       var sel=Number(b.getAttribute("data-drive-opt"))===D.selected;
+       b.classList.toggle("sel",sel);
+       b.setAttribute("aria-pressed",sel);
+       b.querySelector(".opt-dot").textContent=sel?"✓":"";
+     });
+     var sub=$("#drive-submit");if(sub)sub.disabled=false;
+     return;
+   }
+   if(ev.target.closest("#drive-submit")&&D&&D.mode==="question"&&D.selected!==null){
+     submitDriveAnswer();
+   }
+ });
+}
+function spawnStar(){
+ var el=document.createElement("div");
+ el.className="drive-star";el.innerHTML=starSVG();
+ D.scene.appendChild(el);
+ D.stars.push({el:el,prog:0,off:-30+Math.random()*60});
+}
+function driveLoop(t){
+ if(!D)return;
+ var dt=Math.min(60,t-D.last);D.last=t;
+ if(D.mode==="drive"&&!document.hidden){
+   D.elapsed+=dt;
+   if(D.steer)D.targetX=Math.max(13,Math.min(87,D.targetX+D.steer*dt*0.05));
+   D.carX+=(D.targetX-D.carX)*Math.min(1,dt*0.011);
+   var tilt=Math.max(-9,Math.min(9,(D.targetX-D.carX)*0.35));
+   D.car.style.left=D.carX+"%";
+   D.car.style.transform="translateX(-50%) rotate("+tilt+"deg)";
+   D.spawnT-=dt;
+   if(D.spawnT<=0&&D.stars.length<4){spawnStar();D.spawnT=850}
+   var notes=[660,740,830,990,1100];
+   D.stars=D.stars.filter(function(st){
+     st.prog+=dt/3400;
+     var x=50+st.off*st.prog;
+     st.el.style.top=(54+44*st.prog)+"%";
+     st.el.style.left=x+"%";
+     st.el.style.transform="scale("+(0.45+0.9*st.prog)+") rotate("+(st.prog*150)+"deg)";
+     if(st.prog>0.8&&st.prog<1.03&&Math.abs(x-D.carX)<12){
+       st.el.remove();
+       state.stars=(state.stars||0)+1;save();updateDriveHUD();
+       tapSound(notes[D.noteIdx%notes.length]);D.noteIdx++;
+       return false;
+     }
+     if(st.prog>1.06){st.el.remove();return false}
+     return true;
+   });
+   var remain=Math.max(0,10000-D.elapsed);
+   var ring=$("#drive-ring"),count=$("#drive-count"),prog=$("#drive-progress");
+   if(ring)ring.style.strokeDashoffset=String(169.6*(D.elapsed/10000));
+   if(count)count.textContent=fa(Math.ceil(remain/1000));
+   if(prog)prog.style.width=((state.driveIndex+D.elapsed/10000)/5*100)+"%";
+   if(D.elapsed>=10000)openDriveQuestion();
+ }
+ if(D)D.raf=requestAnimationFrame(driveLoop);
+}
+function openDriveQuestion(){
+ if(!D)return;
+ D.mode="question";D.selected=null;tapSound(880);
+ var idx=state.driveIndex,dq=DRIVE_QUESTIONS[idx],L=LESSONS[dq.lesson];
+ var order=state.shuffles["drive_"+idx];
+ D.popup.innerHTML='<div class="drive-popup"><div class="drive-qcard">'
+  +'<span class="lesson-tag" style="background:linear-gradient(90deg,'+L.c1+','+L.c2+')">درس '+fa(L.num)+': '+esc(L.title)+' · ۱ امتیاز</span>'
+  +'<h3>'+fa(idx+1)+") "+esc(dq.q)+'</h3>'
+  +'<div class="opt-list">'+order.map(function(oi){
+      return '<button class="opt-btn" data-drive-opt="'+oi+'" aria-pressed="false">'
+       +'<span class="opt-dot"></span><span>'+esc(dq.options[oi])+'</span></button>';
+    }).join("")+'</div>'
+  +'<button class="big-btn" id="drive-submit" disabled>ثبت پاسخ و ادامهٔ رانندگی 🏎️</button>'
+  +'</div></div>';
+ var ring=$("#drive-ring"),count=$("#drive-count");
+ if(ring)ring.style.strokeDashoffset="169.6";
+ if(count)count.textContent="۰";
+}
+function submitDriveAnswer(){
+ state.answers.drive[state.driveIndex]=D.selected;
+ state.driveIndex++;
+ D.selected=null;D.popup.innerHTML="";
+ save();tapSound(760);
+ if(state.driveIndex>=5){
+   D.mode="celebrate";updateDriveHUD();
+   var prog=$("#drive-progress");if(prog)prog.style.width="100%";
+   D.popup.innerHTML='<div class="drive-celebrate"><div class="big">🎉 آفرین! رانندگی تمام شد</div>'
+    +'<p class="small">⭐ '+fa(state.stars||0)+' ستاره جمع کردی.<br>حالا پاسخ‌هایت را بررسی کن.</p></div>';
+   tapSound(880);setTimeout(function(){tapSound(1040)},180);setTimeout(function(){tapSound(1240)},360);
+   launchConfetti(true);
+   D.timer=setTimeout(function(){
+     cleanupDrive();
+     state.phase="review";save();renderReview();window.scrollTo(0,0);
+   },2100);
+ }else{
+   D.elapsed=0;D.mode="drive";D.last=performance.now();
+   updateDriveHUD();
+ }
+}
+/* ================= review driving answers ================= */
+function renderReview(){
+ var allAnswered=state.answers.drive.every(function(v){return v!==null});
+ var blocks=DRIVE_QUESTIONS.map(function(dq,i){
+   var L=LESSONS[dq.lesson],order=state.shuffles["drive_"+i];
+   return '<section class="review-q"><div class="section-head">'
+    +'<span class="section-badge" style="background:linear-gradient(90deg,'+L.c1+','+L.c2+')">سؤال رانندگی '+fa(i+1)+' · درس '+fa(L.num)+'</span>'
+    +'<span class="section-pts">۱ امتیاز</span></div>'
+    +'<p class="section-prompt">'+esc(dq.q)+'</p>'
+    +'<div class="opt-list two">'+order.map(function(oi){
+        var sel=state.answers.drive[i]===oi;
+        return '<button class="opt-btn'+(sel?" sel":"")+'" data-act="review-opt" data-q="'+i+'" data-id="'+oi+'" aria-pressed="'+sel+'">'
+         +'<span class="opt-dot">'+(sel?"✓":"")+'</span><span>'+esc(dq.options[oi])+'</span></button>';
+      }).join("")+'</div></section>';
+ }).join("");
+ $("#app").innerHTML=
+  '<div class="banner">'+bannerSVG(4)+'</div>'
+ +'<h2 class="q-title">بررسی پاسخ‌های رانندگی 🏎️</h2>'
+ +'<p class="q-intro">پاسخ هر ۵ سؤال رانندگی اینجاست؛ اگر خواستی، روی گزینهٔ دیگری بزن تا پاسخت عوض شود.</p>'
+ +'<div class="badge-center"><span class="teacher-badge"><span class="orn">✿</span>آموزگار: سمانه مرادنژاد<span class="orn">✿</span></span></div>'
+ +blocks
+ +'<div class="bottom-nav">'
+ +(allAnswered?'<p class="nav-msg done">✅ هر ۵ پاسخ ثبت شده است؛ حالا نوبت سؤال‌های بزرگ است.</p>'
+              :'<p class="nav-msg">برای ادامه، به همهٔ سؤال‌های رانندگی پاسخ بده.</p>')
+ +'<div class="nav-row">'
+ +'<button class="nav-prev" data-act="review-prev">▶️ قبلی</button>'
+ +'<button class="nav-next" data-act="review-next" '+(allAnswered?"":"disabled")+'>سؤال‌های بزرگ ◀️</button>'
+ +'</div></div>'
+ +'<p class="footer-note">پاسخ‌ها خودکار ذخیره می‌شوند؛ اگر صفحه بسته شود، از همین‌جا ادامه می‌دهی.</p>';
+}
+/* ================= actions ================= */
+function goPage(idx){
+ state.page=Math.max(0,Math.min(PAGES.length-1,idx));
+ state.current=PAGES[state.page].qi;
+ state.phase="big";save();render(false);window.scrollTo(0,0);
+}
+document.addEventListener("click",function(ev){
+ var el=ev.target.closest("[data-act]");
+ if(!el)return;
+ var act=el.getAttribute("data-act");
+ if(act==="modal-back"){if(ev.target===el)closeModal();return}
+ if(el.disabled)return;
+ var qi=state.current,secId=el.getAttribute("data-sec");
+ var id=el.getAttribute("data-id")!==null?Number(el.getAttribute("data-id")):null;
+ switch(act){
+  case "mute":
+    muted=!muted;state.muted=muted;save();render(true);if(!muted)tapSound(760);break;
+  case "start":
+    if(state.name.trim().length===0)break;
+    tapSound(740);
+    if(state.phase==="big")goPage(state.page||0);
+    else if(state.phase==="review"){renderReview();window.scrollTo(0,0)}
+    else if(state.phase==="drive")showDrive();
+    else openModal("confirm-name");
+    break;
+  case "prev":
+    tapSound(520);
+    if((state.page||0)===0){state.phase="review";save();renderReview();window.scrollTo(0,0)}
+    else goPage(state.page-1);
+    break;
+  case "next":
+    if(!pageComplete(state.page||0))break;
+    tapSound(740);
+    if((state.page||0)===PAGES.length-1)openModal("finish");
+    else goPage(state.page+1);
+    break;
+  case "finish-yes":
+    state.finished=true;state.finishDate=new Date().toISOString();viewingReport=true;
+    closeModal();save();render(false);window.scrollTo(0,0);
+    tapSound(880);setTimeout(function(){tapSound(1040)},160);
+    launchConfetti();break;
+  case "modal-close":tapSound(520);closeModal();break;
+    cleanupDrive();state=newState("");state.muted=muted;matchSel={};reportPNG=null;confettiDone=false;
+    closeModal();save();render(false);window.scrollTo(0,0);tapSound(740);break;
+  case "save-png":
+    tapSound(760);
+    generatePNG().then(function(){downloadPNG();openModal("png")});break;
+  case "show-png":
+    tapSound(700);
+    if(reportPNG)openModal("png");
+    else generatePNG().then(function(){openModal("png")});
+    break;
+  case "download-png":tapSound(760);downloadPNG();break;
+  case "confirm-start":
+    closeModal();tapSound(740);showDrive();break;
+  case "locked-view":
+    viewingReport=true;tapSound(740);renderReport();window.scrollTo(0,0);break;
+  case "locked-back":
+    viewingReport=false;tapSound(520);renderLocked();window.scrollTo(0,0);break;
+  case "pin-confirm":{
+    var pinEl=$("#pin-input");
+    if(pinEl&&pinEl.value==="1404"){
+      cleanupDrive();
+      try{localStorage.removeItem(LS_KEY)}catch(e){}
+      state=newState("");state.muted=muted;matchSel={};reportPNG=null;
+      confettiDone=false;viewingReport=false;
+      closeModal();save();renderStart();window.scrollTo(0,0);tapSound(880);
+    }else{closeModal()}
+    break}
+  case "drive-mute":
+    muted=!muted;state.muted=muted;save();el.textContent=muted?"🔇":"🔊";
+    if(!muted)tapSound(760);break;
+  case "review-opt":
+    state.answers.drive[Number(el.getAttribute("data-q"))]=id;
+    tapSound(680);save();render(true);break;
+  case "review-next":
+    if(state.answers.drive.some(function(v){return v===null}))break;
+    tapSound(740);goPage(0);break;
+  case "review-prev":
+    tapSound(520);renderStart();window.scrollTo(0,0);break;
+  case "wt-tap":{
+    var wg=el.getAttribute("data-game"),wa=state.answers.big[qi][secId][wg],wpos=wa.indexOf(id);
+    if(wpos>=0)wa.splice(wpos,1);else wa.push(id);
+    tapSound(wpos>=0?500:690);save();render(true);break}
+  case "wt-undo":
+    state.answers.big[qi][secId][el.getAttribute("data-game")].pop();
+    tapSound(500);save();render(true);break;
+  case "wt-clear":
+    state.answers.big[qi][secId][el.getAttribute("data-game")]=[];
+    tapSound(500);save();render(true);break;
+  case "flower-chip":
+    flowerSel=(flowerSel===id?null:id);tapSound(660);render(true);break;
+  case "flower-petal":{
+    var fa2=state.answers.big[qi][secId];
+    if(flowerSel!==null){
+      Object.keys(fa2).forEach(function(k){if(fa2[k]===flowerSel)delete fa2[k]});
+      if(fa2[id]===flowerSel)delete fa2[id];else fa2[id]=flowerSel;
+      flowerSel=null;tapSound(700);
+    }else if(fa2[id]!==undefined){delete fa2[id];tapSound(500)}
+    else tapSound(560);
+    save();render(true);break}
+  case "order-tap":{
+    var a=state.answers.big[qi][secId],pos=a.indexOf(id);
+    if(pos>=0)a.splice(pos,1);else a.push(id);
+    tapSound(pos>=0?500:680);save();render(true);break}
+  case "order-undo":
+    state.answers.big[qi][secId].pop();tapSound(500);save();render(true);break;
+  case "order-clear":
+    state.answers.big[qi][secId]=[];tapSound(500);save();render(true);break;
+  case "match-prompt":{
+    var m=state.answers.big[qi][secId],key=qi+"_"+secId;
+    if(m[id]!==undefined){delete m[id];matchSel[key]=null;tapSound(500)}
+    else{matchSel[key]=(matchSel[key]===id?null:id);tapSound(660)}
+    save();render(true);break}
+  case "match-answer":{
+    var mm=state.answers.big[qi][secId],k2=qi+"_"+secId,sel=matchSel[k2];
+    var existing=null;
+    Object.keys(mm).forEach(function(k){if(mm[k]===id)existing=Number(k)});
+    if(existing!==null&&sel===null||existing!==null&&sel===existing){
+      delete mm[existing];matchSel[k2]=null;tapSound(500);
+    }else if(sel!==null&&sel!==undefined){
+      if(existing!==null)delete mm[existing];
+      mm[sel]=id;matchSel[k2]=null;tapSound(700);
+    }else{tapSound(560)}
+    save();render(true);break}
+  case "scr-tile":{
+    var wi=Number(el.getAttribute("data-word"));
+    var built=state.answers.big[qi][secId][wi];
+    var word=BIG_QUESTIONS[qi].sections.filter(function(s){return s.id===secId})[0].words[wi].word;
+    if(built.length<word.length&&built.indexOf(id)<0)built.push(id);
+    tapSound(680);save();render(true);break}
+  case "scr-del":
+    state.answers.big[qi][secId][Number(el.getAttribute("data-word"))].pop();
+    tapSound(500);save();render(true);break;
+  case "scr-clear":
+    state.answers.big[qi][secId][Number(el.getAttribute("data-word"))]=[];
+    tapSound(500);save();render(true);break;
+  case "mcq-opt":
+    state.answers.big[qi][secId][Number(el.getAttribute("data-sub"))]=id;
+    tapSound(680);save();render(true);break;
+  case "tf-btn":
+    state.answers.big[qi][secId][id]=(el.getAttribute("data-val")==="1");
+    tapSound(680);save();render(true);break;
+  case "pick-item":{
+    var p=state.answers.big[qi][secId],pp=p.indexOf(id);
+    if(pp>=0){p.splice(pp,1);tapSound(500)}
+    else if(p.length<5){p.push(id);tapSound(680)}
+    else{tapSound(440);break}
+    save();render(true);break}
+ }
+});
+/* teacher unlock: press-and-hold badge (no visible hint) */
+var holdTimer=null;
+document.addEventListener("pointerdown",function(ev){
+ if(ev.target.closest&&ev.target.closest(".teacher-badge")){
+   holdTimer=setTimeout(function(){
+     openModal("pin");
+     setTimeout(function(){var p=$("#pin-input");if(p)p.focus()},60);
+   },3000);
+ }
+});
+["pointerup","pointercancel"].forEach(function(t){
+ document.addEventListener(t,function(){if(holdTimer){clearTimeout(holdTimer);holdTimer=null}});
+});
+document.addEventListener("contextmenu",function(ev){
+ if(ev.target.closest&&ev.target.closest(".teacher-badge"))ev.preventDefault();
+});
+/* ================= init ================= */
+state=load()||newState("");
+muted=!!state.muted;
+if(state.finished){render(false)}
+else if(state.name.trim()&&(state.phase==="drive"||state.phase==="review"||state.phase==="big")){render(false)}
+else{state.phase="start";render(false)}
+</script>
+</body>
+</html>
